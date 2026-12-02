@@ -10952,14 +10952,6 @@
       "title": "LLM Agents for Financial Knowledge Graphs: A Survey",
       "paper_id": "2611.33584v2"
     },
-    "2611.41255v1": {
-      "title": "Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap",
-      "paper_id": "2611.41255v1"
-    },
-    "2611.41248v1": {
-      "title": "Resource Adequacy with Renewables and Storage -- Part I: An Exact Decomposition of Loss-of-Load Hours and Expected Energy Not Served",
-      "paper_id": "2611.41248v1"
-    },
     "2611.39652v1": {
       "title": "Data and Inequality",
       "paper_id": "2611.39652v1"
@@ -11167,6 +11159,146 @@
     "repec:RePEc:ces:ceswps:_13180": {
       "title": "The Technological Roots of Economic Dependence",
       "paper_id": "repec:RePEc:ces:ceswps:_13180"
+    },
+    "2612.02245v1": {
+      "title": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
+      "paper_id": "2612.02245v1"
+    },
+    "2612.02069v1": {
+      "title": "The Impact of Digitization Policies on Blood and Plasma Donations and Donor Retention",
+      "paper_id": "2612.02069v1"
+    },
+    "2612.02010v1": {
+      "title": "Do provincial lines make regions or follow them? Evidence from Spain, France and Italy",
+      "paper_id": "2612.02010v1"
+    },
+    "2612.01859v1": {
+      "title": "Resource Adequacy with Renewables and Storage -- Part IV: Storage Fleets, Coupled Reservoirs, and Fuel Security",
+      "paper_id": "2612.01859v1"
+    },
+    "2612.01840v1": {
+      "title": "Resource Adequacy with Renewables and Storage -- Part III: Long Renewable Droughts and a Two-Part Capacity Credit for Storage",
+      "paper_id": "2612.01840v1"
+    },
+    "2612.01820v1": {
+      "title": "Reconstructing firm-level production networks through cross-country transfer learning",
+      "paper_id": "2612.01820v1"
+    },
+    "2612.01013v1": {
+      "title": "An Equilibrium Analysis on China's Higher Education Market under Admission Uncertainty",
+      "paper_id": "2612.01013v1"
+    },
+    "2612.00902v1": {
+      "title": "What Is a Capability Lead Worth? Leadership, Demand, and Releases at the AI Frontier",
+      "paper_id": "2612.00902v1"
+    },
+    "2612.00544v1": {
+      "title": "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work",
+      "paper_id": "2612.00544v1"
+    },
+    "2612.00330v1": {
+      "title": "The rise and fall of the gap between crude and life-table death rates",
+      "paper_id": "2612.00330v1"
+    },
+    "2612.00224v1": {
+      "title": "Defense Dynamics: A Quantitative Model of War",
+      "paper_id": "2612.00224v1"
+    },
+    "2611.41255v2": {
+      "title": "Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap",
+      "paper_id": "2611.41255v2"
+    },
+    "2611.41248v2": {
+      "title": "Resource Adequacy with Renewables and Storage -- Part I: An Exact Decomposition of Loss-of-Load Hours and Expected Energy Not Served",
+      "paper_id": "2611.41248v2"
+    },
+    "2612.02095v1": {
+      "title": "Robust treatment estimation with high-dimensional controls",
+      "paper_id": "2612.02095v1"
+    },
+    "2612.01415v1": {
+      "title": "Efficient learning using U-statistics with a valid instrumental variable",
+      "paper_id": "2612.01415v1"
+    },
+    "2612.00749v1": {
+      "title": "Probabilistic forecasting with exogenous predictors and tempered fractional dynamics",
+      "paper_id": "2612.00749v1"
+    },
+    "2612.00350v1": {
+      "title": "Root-$n$ Asymptotically Normal Estimation of Unconditional Quantile Partial Effects",
+      "paper_id": "2612.00350v1"
+    },
+    "2612.02097v1": {
+      "title": "Understanding Pandora's Rule Why It Works and When It Works",
+      "paper_id": "2612.02097v1"
+    },
+    "2612.01789v1": {
+      "title": "Optimal Demand-Driven Budgets",
+      "paper_id": "2612.01789v1"
+    },
+    "2612.01355v1": {
+      "title": "Betweenness-based comparability and dictatorship: Two-agent case",
+      "paper_id": "2612.01355v1"
+    },
+    "2612.01319v1": {
+      "title": "Betweenness-based comparability and independence of irrelevant alternatives",
+      "paper_id": "2612.01319v1"
+    },
+    "2612.01204v1": {
+      "title": "Vertical Assignment with Costly Verification",
+      "paper_id": "2612.01204v1"
+    },
+    "2612.01082v1": {
+      "title": "Artificial Intelligence, Screening, and the Promotion Pipeline",
+      "paper_id": "2612.01082v1"
+    },
+    "2612.00886v1": {
+      "title": "The Limits of Recommender Systems",
+      "paper_id": "2612.00886v1"
+    },
+    "2612.00556v1": {
+      "title": "Computing Fair and Efficient Indivisible Chore Allocations with Bounded Surplus",
+      "paper_id": "2612.00556v1"
+    },
+    "2612.00487v1": {
+      "title": "The Complexity of Discrete Colonel Blotto Games",
+      "paper_id": "2612.00487v1"
+    },
+    "2612.00375v1": {
+      "title": "Classification in Equilibrium: Structure of Optimal Decision Rules",
+      "paper_id": "2612.00375v1"
+    },
+    "2612.00118v1": {
+      "title": "Faster than Autarky",
+      "paper_id": "2612.00118v1"
+    },
+    "2612.01061v1": {
+      "title": "Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry",
+      "paper_id": "2612.01061v1"
+    },
+    "W7241946492": {
+      "title": "The Effect of Third Party Funds and Bi Rate on Profitability at Pt Bank Mega Tbk 2016-2025 Period",
+      "paper_id": "https://doi.org/10.37012/ileka.v7i2.4212"
+    },
+    "bank_of_canada:https://www.bankofcanada.ca/2026/12/staff-working-paper-2026-45/": {
+      "title": "More Data, Better Core Inflation? Evidence from CPI Disaggregation Using Microdata",
+      "paper_id": "bank_of_canada:https://www.bankofcanada.ca/2026/12/staff-working-paper-2026-45/"
+    },
+    "worldbank:40142159": {
+      "title": "Climate Change and Polarization: Some Inconvenient Evidence from Sub-Saharan Africa",
+      "paper_id": "worldbank:40142159"
+    },
+    "repec:RePEc:ces:ceswps:_13178": {
+      "title": "Divestment and Buy-Backs of Shareholding Interlocks Under Common and Cross Ownership",
+      "paper_id": "repec:RePEc:ces:ceswps:_13178"
+    },
+    "repec:RePEc:ces:ceswps:_13177": {
+      "title": "The (“Double’’) Edgeworth Paradox in Multi-Product Oligopoly in the Presence of Income Effects",
+      "paper_id": "repec:RePEc:ces:ceswps:_13177"
+    },
+    "repec:RePEc:bis:biswps:1402": {
+      "title": "A global long-run quarterly GDP database: sources, construction and validation",
+      "paper_id": "repec:RePEc:bis:biswps:1402"
     }
   },
   "edges": [
@@ -49508,6 +49640,96 @@
     {
       "from": "W7241579982",
       "to": "W7157092439",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W2538993917",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W2925208868",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W3039102058",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W3047455196",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W3116904700",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W3176367763",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W3194796145",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W3195612292",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W3211237331",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W3216929206",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W4205366056",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W4392919717",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W4403341467",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W4408111999",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W4409508982",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W4413001720",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W7130643465",
+      "type": "cites"
+    },
+    {
+      "from": "W7241946492",
+      "to": "W7220440300",
       "type": "cites"
     }
   ]

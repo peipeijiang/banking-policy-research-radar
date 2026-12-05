@@ -11160,10 +11160,6 @@
       "title": "The Technological Roots of Economic Dependence",
       "paper_id": "repec:RePEc:ces:ceswps:_13180"
     },
-    "2612.02245v1": {
-      "title": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
-      "paper_id": "2612.02245v1"
-    },
     "2612.02069v1": {
       "title": "The Impact of Digitization Policies on Blood and Plasma Donations and Donor Retention",
       "paper_id": "2612.02069v1"
@@ -11455,6 +11451,110 @@
     "repec:RePEc:fip:fedlwp:104198": {
       "title": "Monetary Policy During Technological Transformation",
       "paper_id": "repec:RePEc:fip:fedlwp:104198"
+    },
+    "2612.05850v1": {
+      "title": "From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data",
+      "paper_id": "2612.05850v1"
+    },
+    "2612.06239v1": {
+      "title": "Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development",
+      "paper_id": "2612.06239v1"
+    },
+    "2612.05688v1": {
+      "title": "Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain",
+      "paper_id": "2612.05688v1"
+    },
+    "2612.04867v1": {
+      "title": "Regional Integration of Landlocked Small Open Economies: Empirical Evidence from Mongolia, Central Asia and Caucasus",
+      "paper_id": "2612.04867v1"
+    },
+    "2612.02245v2": {
+      "title": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
+      "paper_id": "2612.02245v2"
+    },
+    "2612.06149v1": {
+      "title": "SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models",
+      "paper_id": "2612.06149v1"
+    },
+    "2612.05536v1": {
+      "title": "Mixed-Frequency Considerations for Functional VARs",
+      "paper_id": "2612.05536v1"
+    },
+    "2612.05165v1": {
+      "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation",
+      "paper_id": "2612.05165v1"
+    },
+    "2612.04836v1": {
+      "title": "Language Model Enhanced Adaptive Designs for Power and Participant Welfare",
+      "paper_id": "2612.04836v1"
+    },
+    "2612.06193v1": {
+      "title": "Existence of Dynamic Equilibria in Continuous-Time Heterogeneous-Agent Economies",
+      "paper_id": "2612.06193v1"
+    },
+    "2612.06077v1": {
+      "title": "When to Stage? Optimal Contracts and Dynamic Project Organization",
+      "paper_id": "2612.06077v1"
+    },
+    "2612.05955v1": {
+      "title": "The lattice of worker-quasi-stable matchings under strong substitutability for firms",
+      "paper_id": "2612.05955v1"
+    },
+    "2612.05925v1": {
+      "title": "Constrained Equal Awards and Losses Extremize All Schur-Convex Inequality Measures",
+      "paper_id": "2612.05925v1"
+    },
+    "2612.04968v1": {
+      "title": "The Limits of Stability under Group Strategy-Proofness",
+      "paper_id": "2612.04968v1"
+    },
+    "2612.04712v1": {
+      "title": "Learning Faster by Watching Others",
+      "paper_id": "2612.04712v1"
+    },
+    "2612.05081v1": {
+      "title": "Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank",
+      "paper_id": "2612.05081v1"
+    },
+    "2612.04902v1": {
+      "title": "Optimal Reinsurance Premium Differentiation with Endogenous Classification among Competing Insurers",
+      "paper_id": "2612.04902v1"
+    },
+    "W7242523933": {
+      "title": "MARKET-BASED CAPITALIZATION MECHANISMS AND HYBRID CAPITAL INSTRUMENTS IN TRANSFORMING STATE-OWNED COMMERCIAL BANKS",
+      "paper_id": "https://doi.org/10.5281/zenodo.24789175"
+    },
+    "W7242485943": {
+      "title": "Bank-level technology investment and bank performance: The moderating role of ownership concentration in Jordanian commercial banks",
+      "paper_id": "https://doi.org/10.21511/bbs.21(4).2026.26"
+    },
+    "W7242119593": {
+      "title": "Efficiency beyond profit: a dual-model analysis of cost and revenue efficiency in commercial banking evidence from ethiopia",
+      "paper_id": "https://doi.org/10.1057/s41599-026-09639-x"
+    },
+    "W7242517282": {
+      "title": "Effective demand, inflation and the persistence of unemployment: workers’ price expectations and the law of motion of the US unemployment attractor",
+      "paper_id": "https://doi.org/10.21203/rs.3.rs-11960826/v1"
+    },
+    "W7242511546": {
+      "title": "Heterogeneidad macroeconómica en Colombia (2001-2026): Un análisis descriptivo de tendencias por periodo presidencial. —Working paper—",
+      "paper_id": "https://doi.org/10.5281/zenodo.24797548"
+    },
+    "repec:RePEc:ces:ceswps:_13173": {
+      "title": "Unrealistic Optimism About Future Health and Retirement Timing",
+      "paper_id": "repec:RePEc:ces:ceswps:_13173"
+    },
+    "repec:RePEc:ces:ceswps:_13174": {
+      "title": "The Great Recession and U.S. Fertility: The Role of Migration",
+      "paper_id": "repec:RePEc:ces:ceswps:_13174"
+    },
+    "repec:RePEc:fip:fedlwp:104202": {
+      "title": "Beyond Physical Damage: Housing Prices, Vacancies, and Neighborhood Activity After a Tornado",
+      "paper_id": "repec:RePEc:fip:fedlwp:104202"
+    },
+    "repec:RePEc:fip:fedpwp:104201": {
+      "title": "In the Shadows: Technology Investment and Mortgage Market Dynamics",
+      "paper_id": "repec:RePEc:fip:fedpwp:104201"
     }
   },
   "edges": [
@@ -50636,6 +50736,1026 @@
     {
       "from": "W7242197516",
       "to": "W7171946430",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W2103156371",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W2762041969",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W2969796370",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W2987883716",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W3002848836",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W3034986890",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W3086908670",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W3123092007",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W3123166112",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W3124705764",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W3139079923",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W3175941653",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W3204791647",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W3211427364",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4281401766",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4288040918",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4318575960",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4327966072",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4386292947",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4390971877",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4391263238",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4399237429",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4399516122",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4400122554",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4403942157",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4405110802",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4409433530",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4410262448",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4410358223",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4415682065",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W4417104773",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W7001214449",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W7128743904",
+      "type": "cites"
+    },
+    {
+      "from": "W7242485943",
+      "to": "W7131076222",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W19359585",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W71398840",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W135853945",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W173999615",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W883549225",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W1582552893",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W1589963777",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W1653844532",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W1999534493",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2008548912",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2013570781",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2048829498",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2052129015",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2055010094",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2058906669",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2068543158",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2076452041",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2076454816",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2104741907",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2107870963",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2111652331",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2116571340",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2129763896",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2133864799",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2135296523",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2135365107",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2137332024",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2150059822",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2160788692",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2166432442",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2167168670",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2416196831",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2464006516",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2482363833",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2487637455",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2514232764",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2557820783",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2569527020",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2582625907",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2589893882",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2606418930",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2731628514",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2752617332",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2752657285",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2780563701",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2782277402",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2801411097",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2890911429",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2903609730",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2905679278",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2910031683",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2928781695",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2969223669",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2972247190",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3005771466",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3014996171",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3033693216",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3034039979",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3035484476",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3043170211",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3082481106",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3084511695",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3087538372",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3093118394",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3094402076",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3104696041",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3110750906",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3121306919",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3121769729",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3124170885",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3124509518",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3126216822",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3129859323",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3135574725",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3137545952",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3165257114",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3173554640",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3176702983",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3181391800",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3191883529",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3193979577",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3194238329",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3200730643",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3209406087",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4206898568",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4213124031",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4214578702",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4220677513",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4233869544",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4246683298",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4280636487",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4291432968",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4300395170",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4312006413",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4313189597",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4317033180",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4365449473",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4367626739",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4380366498",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4385576178",
+      "type": "cites"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W7163543539",
+      "type": "related"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3083154957",
+      "type": "related"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2806397966",
+      "type": "related"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W7217575012",
+      "type": "related"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2741512421",
+      "type": "related"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2993204879",
+      "type": "related"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W4360979053",
+      "type": "related"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W3182766313",
+      "type": "related"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2541665659",
+      "type": "related"
+    },
+    {
+      "from": "W7242119593",
+      "to": "W2569527020",
+      "type": "related"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W44278768",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W435318828",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W1577826891",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W1588163064",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W1814560945",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W1830719945",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W1870901484",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W1975994995",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W1996141087",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2000842688",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2001767342",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2007347227",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2007842677",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2012901989",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2017341347",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2025548740",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2028995298",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2037780786",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2037982943",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2038532793",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2041662795",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2041811101",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2046076301",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2052647713",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2059215693",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2073241381",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2093272448",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2097580026",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2097633087",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2103688234",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2117178635",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2132116952",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2137057669",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2140849362",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2147269409",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2152156754",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2156027316",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2160671191",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2272326785",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2597551720",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2607405307",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2768472649",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2796635882",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2890106954",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W2900501287",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W3021692606",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W3023860469",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W3121692518",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W3122370327",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W3122853957",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W3123426266",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W3124553281",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W3124662040",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W3124690764",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W3125362734",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W3217520186",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W4291327732",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W4293327477",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W4311966777",
+      "type": "cites"
+    },
+    {
+      "from": "W7242517282",
+      "to": "W7075617463",
       "type": "cites"
     }
   ]

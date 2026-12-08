@@ -7448,10 +7448,6 @@
       "title": "The Impacts of Unauthorized Immigration on U.S. Labor and Housing Markets: New Evidence from Administrative Microdata",
       "paper_id": "repec:RePEc:fip:fedfwp:103940"
     },
-    "repec:RePEc:fip:fedfwp:103935": {
-      "title": "Cash Transfers in Developing Countries: Local Multipliers, Aggregate Effects, and External Adjustment",
-      "paper_id": "repec:RePEc:fip:fedfwp:103935"
-    },
     "2610.23283v1": {
       "title": "Market Efficiency in a Changing Asset Population: Mobility, Entry, and Survival over Cryptocurrency's Full History",
       "paper_id": "2610.23283v1"
@@ -11667,6 +11663,158 @@
     "repec:RePEc:bfr:banfra:1070": {
       "title": "Information in (and not in) interest rate surveys",
       "paper_id": "repec:RePEc:bfr:banfra:1070"
+    },
+    "2612.11288v1": {
+      "title": "Exposed does not mean hosed: understanding AI potential at work",
+      "paper_id": "2612.11288v1"
+    },
+    "2612.11318v1": {
+      "title": "Measuring Change in Income Inequality: An Axiomatic Approach with Applications to Europe and USA",
+      "paper_id": "2612.11318v1"
+    },
+    "2612.11213v1": {
+      "title": "Who Bears the Markdown?",
+      "paper_id": "2612.11213v1"
+    },
+    "2612.10970v1": {
+      "title": "Whose Threshold? Ambiguity Aversion, Medical Testing, and Preventive Care under Health Insurance",
+      "paper_id": "2612.10970v1"
+    },
+    "2612.09753v1": {
+      "title": "Decoding Collaboration: An Open-Source Tool for Identifying Contributing Members in Student Groups",
+      "paper_id": "2612.09753v1"
+    },
+    "2612.09717v1": {
+      "title": "Text, Not Demand: Why Market Size Does Not Steer AI Progress across Languages",
+      "paper_id": "2612.09717v1"
+    },
+    "2612.09593v1": {
+      "title": "Does world economic growth add wealth? A ledger of the market, nature, the future and knowledge",
+      "paper_id": "2612.09593v1"
+    },
+    "2612.09164v1": {
+      "title": "Climate Leadership and Policy Diffusion in a Trade-Mediated Network Game",
+      "paper_id": "2612.09164v1"
+    },
+    "2612.08926v1": {
+      "title": "An ISO 23053:2023 inspired framework for analysing computational models and simulations related to economics",
+      "paper_id": "2612.08926v1"
+    },
+    "2612.11551v1": {
+      "title": "High-dimensional moderate deviations and Gaussian bootstrap over rectangles",
+      "paper_id": "2612.11551v1"
+    },
+    "2612.10038v1": {
+      "title": "Generalized Covariance Online Estimator and Sample Split Inference",
+      "paper_id": "2612.10038v1"
+    },
+    "2612.11415v1": {
+      "title": "Chat-First Data Analytics",
+      "paper_id": "2612.11415v1"
+    },
+    "2612.09270v1": {
+      "title": "Bias-reduced covariate adjustment for survival outcomes in randomized controlled trials with leave-one-out",
+      "paper_id": "2612.09270v1"
+    },
+    "2612.09876v1": {
+      "title": "Finding Lorelei? A Tensor-Spectral Approach to Protest Cycles",
+      "paper_id": "2612.09876v1"
+    },
+    "2612.08511v1": {
+      "title": "The evolution of econometric methods: AI-augmented topic modeling",
+      "paper_id": "2612.08511v1"
+    },
+    "2612.07524v1": {
+      "title": "Average first, then normalise: Pitfalls of relative scores in forecast evaluation",
+      "paper_id": "2612.07524v1"
+    },
+    "2612.11677v1": {
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "paper_id": "2612.11677v1"
+    },
+    "2612.11471v1": {
+      "title": "Double votes: information aggregation and unanimity",
+      "paper_id": "2612.11471v1"
+    },
+    "2612.11534v1": {
+      "title": "The Calculus of Majority Correctness under Organized Influence and Peer Communication",
+      "paper_id": "2612.11534v1"
+    },
+    "2612.11418v1": {
+      "title": "A Square-Root Revenue Shortfall in First-Price Auctions",
+      "paper_id": "2612.11418v1"
+    },
+    "2612.11166v1": {
+      "title": "An Economic Model of Consensus on Distributed Ledgers",
+      "paper_id": "2612.11166v1"
+    },
+    "2612.11165v1": {
+      "title": "Ramsey Taxation and Public Debt in Continuous Time",
+      "paper_id": "2612.11165v1"
+    },
+    "2612.10748v1": {
+      "title": "Paradigm Persuasion: Strategic Bundling of Evidence",
+      "paper_id": "2612.10748v1"
+    },
+    "2612.10351v1": {
+      "title": "Contextually Private Mechanisms: Comment",
+      "paper_id": "2612.10351v1"
+    },
+    "2612.10120v1": {
+      "title": "Stable Leadership and Coups in Political Networks",
+      "paper_id": "2612.10120v1"
+    },
+    "2612.10055v1": {
+      "title": "Debt Overhang versus Liquidity: Equilibrium Transitions in Heterogeneous-Agent Economies",
+      "paper_id": "2612.10055v1"
+    },
+    "2612.10028v1": {
+      "title": "Bounded Enforcement and the Cost of Robust Transparency",
+      "paper_id": "2612.10028v1"
+    },
+    "2612.09487v1": {
+      "title": "Reputation with Frequent Actions",
+      "paper_id": "2612.09487v1"
+    },
+    "2612.09624v1": {
+      "title": "Random Group Rerouting in Network-Design Games",
+      "paper_id": "2612.09624v1"
+    },
+    "2612.09278v1": {
+      "title": "Lattice structure of the preference space under consistency orderings",
+      "paper_id": "2612.09278v1"
+    },
+    "2612.09213v1": {
+      "title": "Monopoly Pricing when Consumers Use a Misspecified Model",
+      "paper_id": "2612.09213v1"
+    },
+    "2612.10829v1": {
+      "title": "Optimal Dynamic Prevention in the Classical Risk Model",
+      "paper_id": "2612.10829v1"
+    },
+    "2612.08778v1": {
+      "title": "Risk Budget Allocation: Does the Risk Metric Matter?",
+      "paper_id": "2612.08778v1"
+    },
+    "2612.09376v1": {
+      "title": "Structural Attention and Sentiment",
+      "paper_id": "2612.09376v1"
+    },
+    "W7241955550": {
+      "title": "КАНАЛИ ВПЛИВУ МОНЕТАРНОЇ ПОЛІТИКИ НА ЕКОНОМІЧНУ АКТИВНІСТЬ ТА ЗАЙНЯТІСТЬ НАСЕЛЕННЯ",
+      "paper_id": "https://doi.org/10.32782/bses.102-9"
+    },
+    "W7243027285": {
+      "title": "The Impact of Financial Service Quality on Customer Loyalty: The Moderating Role of Customer Satisfaction",
+      "paper_id": "https://doi.org/10.71317/jgst.2.12.2026.1201"
+    },
+    "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3315~dc55853ebf.en.pdf": {
+      "title": "When the unthinkable happens : perceptions of monetary policy in tail events",
+      "paper_id": "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3315~dc55853ebf.en.pdf"
+    },
+    "worldbank:40143409": {
+      "title": "Cash Transfers in Developing Countries : Local Multipliers, Aggregate Effects, and External Adjustment",
+      "paper_id": "worldbank:40143409"
     }
   },
   "edges": [
@@ -52444,6 +52592,221 @@
       "from": "W7242565943",
       "to": "W7154990298",
       "type": "related"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W1558194331",
+      "type": "cites"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W2052237872",
+      "type": "cites"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W2112952211",
+      "type": "cites"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W2120140055",
+      "type": "cites"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W3121935849",
+      "type": "cites"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W4387907144",
+      "type": "cites"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W4397031880",
+      "type": "cites"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W4404543345",
+      "type": "cites"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W4404543345",
+      "type": "related"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W7140664474",
+      "type": "related"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W4387907144",
+      "type": "related"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W7223182473",
+      "type": "related"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W7197417340",
+      "type": "related"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W4321640200",
+      "type": "related"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W4396563951",
+      "type": "related"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W4285254095",
+      "type": "related"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W2768548689",
+      "type": "related"
+    },
+    {
+      "from": "W7241955550",
+      "to": "W7160690979",
+      "type": "related"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W2979639723",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W3003439071",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W3005924951",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W3025617680",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W3038401622",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W3039338010",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W3092556505",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W3147924358",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W3161350858",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W3203545560",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W3215101638",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4221022585",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4223646708",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4245292786",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4281696727",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4298003171",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4317036799",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4361188026",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4376149800",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4386243357",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4388001056",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4402013723",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W4403557083",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W7105859146",
+      "type": "cites"
+    },
+    {
+      "from": "W7243027285",
+      "to": "W7167816231",
+      "type": "cites"
     }
   ]
 }

@@ -11952,10 +11952,6 @@
       "title": "Factor-Augmented Local Projections with External Instruments",
       "paper_id": "2612.13809v1"
     },
-    "2612.15389v1": {
-      "title": "Learning to Compete: Intellectual~Property and Generative AI",
-      "paper_id": "2612.15389v1"
-    },
     "2612.15334v1": {
       "title": "Level-Dependent Disappointment Preferences",
       "paper_id": "2612.15334v1"
@@ -12003,6 +11999,110 @@
     "repec:RePEc:ces:ceswps:_13204": {
       "title": "AI Use and Worker Attitudes Toward Employer Monitoring: Evidence from the Gallup Workforce Panel",
       "paper_id": "repec:RePEc:ces:ceswps:_13204"
+    },
+    "2612.16805v1": {
+      "title": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes",
+      "paper_id": "2612.16805v1"
+    },
+    "2612.16857v1": {
+      "title": "Transaction Fragmentation and Pricing-Regime Choice in Cocoa Procurement: A Theoretical Analysis of Processing-Time Constraints",
+      "paper_id": "2612.16857v1"
+    },
+    "2612.15847v1": {
+      "title": "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium",
+      "paper_id": "2612.15847v1"
+    },
+    "2612.15824v1": {
+      "title": "Scheduling long-haul battery-electric trucks: conditions for efficient operation",
+      "paper_id": "2612.15824v1"
+    },
+    "2612.15702v1": {
+      "title": "Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance",
+      "paper_id": "2612.15702v1"
+    },
+    "2612.15701v1": {
+      "title": "Robust US climate migration projections from a multi-disciplinary model comparison",
+      "paper_id": "2612.15701v1"
+    },
+    "2612.17164v1": {
+      "title": "Analytical Average Treatment Effect Bounds with Outcome-Dependent Instruments",
+      "paper_id": "2612.17164v1"
+    },
+    "2612.15920v1": {
+      "title": "Two-commodity kinetic exchange: suppressed condensation, heavy tails",
+      "paper_id": "2612.15920v1"
+    },
+    "2612.15700v1": {
+      "title": "Estimation and Inference for Matrix Factor Models with Unknown Loading Groups",
+      "paper_id": "2612.15700v1"
+    },
+    "2612.17088v1": {
+      "title": "Coarse Learning in Markov Decision Problems",
+      "paper_id": "2612.17088v1"
+    },
+    "2612.17048v1": {
+      "title": "Social influence and collective wisdom in sequential estimation",
+      "paper_id": "2612.17048v1"
+    },
+    "2612.16969v1": {
+      "title": "Comment on \"Recursive Preferences, Correlation Aversion, and the Temporal Resolution of Uncertainty\"",
+      "paper_id": "2612.16969v1"
+    },
+    "2612.16755v1": {
+      "title": "Shopping Agents and the Monetization of Marketplaces",
+      "paper_id": "2612.16755v1"
+    },
+    "2612.16331v1": {
+      "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+      "paper_id": "2612.16331v1"
+    },
+    "2612.16141v1": {
+      "title": "A Network Approach to Merger Analysis",
+      "paper_id": "2612.16141v1"
+    },
+    "2612.15823v1": {
+      "title": "Ironing without Concavity",
+      "paper_id": "2612.15823v1"
+    },
+    "2612.15861v1": {
+      "title": "Personal Agent Market with Verification",
+      "paper_id": "2612.15861v1"
+    },
+    "2612.15389v2": {
+      "title": "Learning to Compete: Intellectual Property and Generative AI",
+      "paper_id": "2612.15389v2"
+    },
+    "2612.15764v1": {
+      "title": "A Proof of the Kelly-Qi Conjecture on the Range of Borda's Rule",
+      "paper_id": "2612.15764v1"
+    },
+    "2612.17089v1": {
+      "title": "Managing AI risk: an insurance perspective",
+      "paper_id": "2612.17089v1"
+    },
+    "2612.15979v1": {
+      "title": "Exact Simulation of the SABR Model: The General Case",
+      "paper_id": "2612.15979v1"
+    },
+    "W7249426133": {
+      "title": "INSTITUTIONAL ARCHITECTURE AND ECONOMIC EFFICIENCY OF NON-PERFORMING LOAN RECOVERY MECHANISMS IN UZBEKISTAN’S COMMERCIAL BANKING SECTOR",
+      "paper_id": "https://doi.org/10.36713/epra32349"
+    },
+    "W7249956720": {
+      "title": "INTEGRATING MACHINE LEARNING EARLY WARNING SYSTEMS AND DIGITAL COLLECTION WORKFLOWS INTO NON-PERFORMING LOAN RECOVERY IN EMERGING MARKETS",
+      "paper_id": "https://doi.org/10.36713/epra32348"
+    },
+    "repec:RePEc:ris:adbewp:023997": {
+      "title": "How Does Gender Matter for Education Technology? Evidence from Randomized Access to Technology and Remote Tutoring for Out-of-School Children",
+      "paper_id": "repec:RePEc:ris:adbewp:023997"
+    },
+    "repec:RePEc:ces:ceswps:_13202": {
+      "title": "Working from Home: Heterogeneous Gains and the Role of Managers",
+      "paper_id": "repec:RePEc:ces:ceswps:_13202"
+    },
+    "repec:RePEc:ces:ceswps:_13201": {
+      "title": "Beyond the Solar Rebound: Natural Gas and Electricity Substitution",
+      "paper_id": "repec:RePEc:ces:ceswps:_13201"
     }
   },
   "edges": [
@@ -54174,6 +54274,156 @@
     {
       "from": "W7249933980",
       "to": "W2922493177",
+      "type": "related"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W2150059822",
+      "type": "cites"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W2300423804",
+      "type": "cites"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W2899713528",
+      "type": "cites"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W3122861456",
+      "type": "cites"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W3124483190",
+      "type": "cites"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W7163538441",
+      "type": "cites"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W7128506497",
+      "type": "related"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W7237366368",
+      "type": "related"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W7132696216",
+      "type": "related"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W7172119609",
+      "type": "related"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W7219926220",
+      "type": "related"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W7163538441",
+      "type": "related"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W7165517406",
+      "type": "related"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W6949641285",
+      "type": "related"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W7219291039",
+      "type": "related"
+    },
+    {
+      "from": "W7249426133",
+      "to": "W7219656451",
+      "type": "related"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W2150059822",
+      "type": "cites"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W3122861456",
+      "type": "cites"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W7166091433",
+      "type": "cites"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W7223269961",
+      "type": "cites"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W7204279110",
+      "type": "related"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W7126203741",
+      "type": "related"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W3084402488",
+      "type": "related"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W4312671790",
+      "type": "related"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W4324353465",
+      "type": "related"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W7222988369",
+      "type": "related"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W7204255710",
+      "type": "related"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W7239800664",
+      "type": "related"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W7160705226",
+      "type": "related"
+    },
+    {
+      "from": "W7249956720",
+      "to": "W7219856833",
       "type": "related"
     }
   ]

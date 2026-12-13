@@ -12112,10 +12112,6 @@
       "title": "THE INFLUENCE OF CORPORATE GOVERNANCE MECHANISM ON THE FINANCIAL PERFORMANCE AND SHAREHOLDERS’ RETURNS OF LISTED DEPOSIT MONEY BANKS IN NIGERIA",
       "paper_id": "https://doi.org/10.25105/ijsmebs.v11i2.27475"
     },
-    "W7250389788": {
-      "title": "FINANCIAL LIQUIDITY SHOCKS AND STOCK PRICE VOLATILITY IN NIGERIA: IMPLICATIONS FOR NIGERIA'S ECONOMIC PERFORMANCE",
-      "paper_id": "https://doi.org/10.5281/zenodo.25094503"
-    },
     "federal_reserve:https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm": {
       "title": "FEDS Paper: Is the Neutral Rate Recoverable from the Yield Curve?",
       "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm"
@@ -12147,6 +12143,26 @@
     "W7237366368": {
       "title": "CREDIT RISK AND INTERNAL AUDIT IN REDUCING NONPERFORMING LOANS IN UZBEKISTAN",
       "paper_id": "https://doi.org/10.5281/zenodo.24416814"
+    },
+    "W7250712988": {
+      "title": "Above Measured Inflation, in Line with Perceived Inflation: Household and Business Inflation Expectations in Uzbekistan, 2018–2026",
+      "paper_id": "https://doi.org/10.5281/zenodo.25132912"
+    },
+    "W7250401605": {
+      "title": "FINANCIAL LIQUIDITY SHOCKS AND STOCK PRICE VOLATILITY IN NIGERIA: IMPLICATIONS FOR NIGERIA'S ECONOMIC PERFORMANCE",
+      "paper_id": "https://doi.org/10.5281/zenodo.25094270"
+    },
+    "W7250730769": {
+      "title": "From Aggregate Sentiment to the Distribution of Beliefs",
+      "paper_id": "https://doi.org/10.5281/zenodo.25128608"
+    },
+    "W7250744825": {
+      "title": "Psychobusiness: Multidimensional Structures of Household Economic Attitudes and Expectations",
+      "paper_id": "https://doi.org/10.5281/zenodo.25129042"
+    },
+    "repec:RePEc:boe:boeewp:024001": {
+      "title": "We just ran thousands of local projections: here is what we learned about monetary policy",
+      "paper_id": "repec:RePEc:boe:boeewp:024001"
     }
   },
   "edges": [
@@ -55176,56 +55192,6 @@
       "type": "related"
     },
     {
-      "from": "W7250389788",
-      "to": "W4407894603",
-      "type": "related"
-    },
-    {
-      "from": "W7250389788",
-      "to": "W7215521034",
-      "type": "related"
-    },
-    {
-      "from": "W7250389788",
-      "to": "W2278517703",
-      "type": "related"
-    },
-    {
-      "from": "W7250389788",
-      "to": "W4391898459",
-      "type": "related"
-    },
-    {
-      "from": "W7250389788",
-      "to": "W2478431322",
-      "type": "related"
-    },
-    {
-      "from": "W7250389788",
-      "to": "W6949513801",
-      "type": "related"
-    },
-    {
-      "from": "W7250389788",
-      "to": "W4233905913",
-      "type": "related"
-    },
-    {
-      "from": "W7250389788",
-      "to": "W2954925560",
-      "type": "related"
-    },
-    {
-      "from": "W7250389788",
-      "to": "W2185916024",
-      "type": "related"
-    },
-    {
-      "from": "W7250389788",
-      "to": "W4407894317",
-      "type": "related"
-    },
-    {
       "from": "W7237366368",
       "to": "W7128506497",
       "type": "related"
@@ -55273,6 +55239,206 @@
     {
       "from": "W7237366368",
       "to": "W7237266792",
+      "type": "related"
+    },
+    {
+      "from": "W7250712988",
+      "to": "W7161170242",
+      "type": "related"
+    },
+    {
+      "from": "W7250712988",
+      "to": "W7242628090",
+      "type": "related"
+    },
+    {
+      "from": "W7250712988",
+      "to": "W2166804652",
+      "type": "related"
+    },
+    {
+      "from": "W7250712988",
+      "to": "W7240941476",
+      "type": "related"
+    },
+    {
+      "from": "W7250712988",
+      "to": "W4414739395",
+      "type": "related"
+    },
+    {
+      "from": "W7250712988",
+      "to": "W4391226982",
+      "type": "related"
+    },
+    {
+      "from": "W7250712988",
+      "to": "W3038304817",
+      "type": "related"
+    },
+    {
+      "from": "W7250712988",
+      "to": "W6925203476",
+      "type": "related"
+    },
+    {
+      "from": "W7250712988",
+      "to": "W7110560572",
+      "type": "related"
+    },
+    {
+      "from": "W7250712988",
+      "to": "W2750061078",
+      "type": "related"
+    },
+    {
+      "from": "W7250401605",
+      "to": "W4407894603",
+      "type": "related"
+    },
+    {
+      "from": "W7250401605",
+      "to": "W7215521034",
+      "type": "related"
+    },
+    {
+      "from": "W7250401605",
+      "to": "W2278517703",
+      "type": "related"
+    },
+    {
+      "from": "W7250401605",
+      "to": "W4391898459",
+      "type": "related"
+    },
+    {
+      "from": "W7250401605",
+      "to": "W2478431322",
+      "type": "related"
+    },
+    {
+      "from": "W7250401605",
+      "to": "W6949513801",
+      "type": "related"
+    },
+    {
+      "from": "W7250401605",
+      "to": "W4233905913",
+      "type": "related"
+    },
+    {
+      "from": "W7250401605",
+      "to": "W2954925560",
+      "type": "related"
+    },
+    {
+      "from": "W7250401605",
+      "to": "W2185916024",
+      "type": "related"
+    },
+    {
+      "from": "W7250401605",
+      "to": "W4407894317",
+      "type": "related"
+    },
+    {
+      "from": "W7250730769",
+      "to": "W3217326108",
+      "type": "related"
+    },
+    {
+      "from": "W7250730769",
+      "to": "W4402559265",
+      "type": "related"
+    },
+    {
+      "from": "W7250730769",
+      "to": "W4383682236",
+      "type": "related"
+    },
+    {
+      "from": "W7250730769",
+      "to": "W3125281209",
+      "type": "related"
+    },
+    {
+      "from": "W7250730769",
+      "to": "W7215388866",
+      "type": "related"
+    },
+    {
+      "from": "W7250730769",
+      "to": "W4399342273",
+      "type": "related"
+    },
+    {
+      "from": "W7250730769",
+      "to": "W2954238170",
+      "type": "related"
+    },
+    {
+      "from": "W7250730769",
+      "to": "W1512932978",
+      "type": "related"
+    },
+    {
+      "from": "W7250730769",
+      "to": "W7225209021",
+      "type": "related"
+    },
+    {
+      "from": "W7250730769",
+      "to": "W2235732524",
+      "type": "related"
+    },
+    {
+      "from": "W7250744825",
+      "to": "W1974937241",
+      "type": "related"
+    },
+    {
+      "from": "W7250744825",
+      "to": "W242447244",
+      "type": "related"
+    },
+    {
+      "from": "W7250744825",
+      "to": "W2172135883",
+      "type": "related"
+    },
+    {
+      "from": "W7250744825",
+      "to": "W7111756784",
+      "type": "related"
+    },
+    {
+      "from": "W7250744825",
+      "to": "W1133310424",
+      "type": "related"
+    },
+    {
+      "from": "W7250744825",
+      "to": "W4318244209",
+      "type": "related"
+    },
+    {
+      "from": "W7250744825",
+      "to": "W4416589669",
+      "type": "related"
+    },
+    {
+      "from": "W7250744825",
+      "to": "W2364104909",
+      "type": "related"
+    },
+    {
+      "from": "W7250744825",
+      "to": "W7250730769",
+      "type": "related"
+    },
+    {
+      "from": "W7250744825",
+      "to": "W2010489624",
       "type": "related"
     }
   ]

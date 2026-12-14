@@ -11836,10 +11836,6 @@
       "title": "Selling Information with Social Learning",
       "paper_id": "2612.12506v1"
     },
-    "2612.12276v1": {
-      "title": "Invisible Hand Theorem at Walras's Bourse",
-      "paper_id": "2612.12276v1"
-    },
     "2612.10748v2": {
       "title": "Paradigm Persuasion: Strategic Bundling of Evidence",
       "paper_id": "2612.10748v2"
@@ -12016,10 +12012,6 @@
       "title": "Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance",
       "paper_id": "2612.15702v1"
     },
-    "2612.15701v1": {
-      "title": "Robust US climate migration projections from a multi-disciplinary model comparison",
-      "paper_id": "2612.15701v1"
-    },
     "2612.17164v1": {
       "title": "Analytical Average Treatment Effect Bounds with Outcome-Dependent Instruments",
       "paper_id": "2612.17164v1"
@@ -12163,6 +12155,86 @@
     "repec:RePEc:boe:boeewp:024001": {
       "title": "We just ran thousands of local projections: here is what we learned about monetary policy",
       "paper_id": "repec:RePEc:boe:boeewp:024001"
+    },
+    "2612.18808v1": {
+      "title": "Workplace Injury Risk and the Gender Wage Gap",
+      "paper_id": "2612.18808v1"
+    },
+    "2612.18443v1": {
+      "title": "Supply-side delivery risk changes the value of electric vehicle demand flexibility and vehicle-to-grid technology in Europe",
+      "paper_id": "2612.18443v1"
+    },
+    "2612.18310v1": {
+      "title": "Scheduling of driver activities for long-distance electric truck operations under uncertainty",
+      "paper_id": "2612.18310v1"
+    },
+    "2612.18159v1": {
+      "title": "An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies",
+      "paper_id": "2612.18159v1"
+    },
+    "W7251523343": {
+      "title": "FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma",
+      "paper_id": "2612.18072v1"
+    },
+    "2612.17512v1": {
+      "title": "Disruptive by Whose Capability? What the Label Credits When a Firm Builds on Another Company's AI Model",
+      "paper_id": "2612.17512v1"
+    },
+    "2612.15701v2": {
+      "title": "Robust US climate migration projections from a multi-disciplinary model comparison",
+      "paper_id": "2612.15701v2"
+    },
+    "2612.18796v1": {
+      "title": "Minimum Wage in Production Networks",
+      "paper_id": "2612.18796v1"
+    },
+    "2612.18562v1": {
+      "title": "Distance Covariance for ICA-based Identification: Asymptotic Theory and Estimation",
+      "paper_id": "2612.18562v1"
+    },
+    "2612.18353v1": {
+      "title": "Direct and Indirect Effects of Stochastic Interventions under Unmeasured Confounding",
+      "paper_id": "2612.18353v1"
+    },
+    "2612.17969v1": {
+      "title": "Two Routes to Validity: Nonstandard Standard Errors Are More Robust Than We Think",
+      "paper_id": "2612.17969v1"
+    },
+    "2612.17677v1": {
+      "title": "Can Machines Learn Weak Signals?",
+      "paper_id": "2612.17677v1"
+    },
+    "2612.18408v1": {
+      "title": "Memory-based Algorithmic Collusion",
+      "paper_id": "2612.18408v1"
+    },
+    "2612.18328v1": {
+      "title": "Territories of Competing Cascades above the Epidemic Threshold",
+      "paper_id": "2612.18328v1"
+    },
+    "2612.17834v1": {
+      "title": "Sequential entry into electoral competition when the possibility of ties is limited",
+      "paper_id": "2612.17834v1"
+    },
+    "2612.18974v1": {
+      "title": "A Base-Anchored Representation of Fitted Loss Models",
+      "paper_id": "2612.18974v1"
+    },
+    "2612.12276v2": {
+      "title": "Invisible Hand Theorem at Walras's Bourse",
+      "paper_id": "2612.12276v2"
+    },
+    "W7250768810": {
+      "title": "ผลกระทบของความไม่แน่นอนทางเศรษฐกิจโลกและปัจจัยการเงินระหว่างประเทศ ต่อดัชนีตลาดหลักทรัพย์แห่งประเทศไทย",
+      "paper_id": "openalex:W7250768810"
+    },
+    "federal_reserve:https://www.federalreserve.gov/econres/ifdp/taxable-income-on-the-job-ladder-on-the-job-search-and-the-welfare-cost-of-labor-taxation.htm": {
+      "title": "IFDP Paper: Taxable Income on the Job Ladder: On-the-Job Search and the Welfare Cost of Labor Taxation",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/ifdp/taxable-income-on-the-job-ladder-on-the-job-search-and-the-welfare-cost-of-labor-taxation.htm"
+    },
+    "repec:RePEc:fip:fedpwp:104210": {
+      "title": "The Universe of Philadelphia Home Sales: A Complete House Price Index, 1936-1945",
+      "paper_id": "repec:RePEc:fip:fedpwp:104210"
     }
   },
   "edges": [
@@ -55439,6 +55511,256 @@
     {
       "from": "W7250744825",
       "to": "W2010489624",
+      "type": "related"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W2099813784",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W2152136804",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W2251648804",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W2963341956",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W2970636124",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W3035101152",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W3037252472",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4298110867",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4366733300",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4385570142",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4387605295",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4388994380",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4404351535",
+      "type": "cites"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W7065882644",
+      "type": "related"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4388994380",
+      "type": "related"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W7214309186",
+      "type": "related"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W3093506934",
+      "type": "related"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W2954359251",
+      "type": "related"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4387605295",
+      "type": "related"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4364378424",
+      "type": "related"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4389519845",
+      "type": "related"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4366733300",
+      "type": "related"
+    },
+    {
+      "from": "W7251523343",
+      "to": "W4404351535",
+      "type": "related"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W1939526929",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W1966910378",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W1975994995",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W2010681793",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W2078266326",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W2084871070",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W2094862176",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W2108855171",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W3121806304",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W3122846673",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W3123951588",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W3126081245",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W4221040930",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W7219402414",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W7219496275",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W7219682665",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W7219777006",
+      "type": "cites"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W6904673183",
+      "type": "related"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W7164586937",
+      "type": "related"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W7215146674",
+      "type": "related"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W7215653788",
+      "type": "related"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W7220112444",
+      "type": "related"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W3047825130",
+      "type": "related"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W7215626642",
+      "type": "related"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W7215563381",
+      "type": "related"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W3164681661",
+      "type": "related"
+    },
+    {
+      "from": "W7250768810",
+      "to": "W3041420078",
       "type": "related"
     }
   ]

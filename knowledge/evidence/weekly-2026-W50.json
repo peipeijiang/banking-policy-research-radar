@@ -1,0 +1,859 @@
+{
+  "generated_at": "2026-12-14T15:03:59.097040",
+  "papers": [
+    {
+      "paper_ref": "P01",
+      "paper_id": "https://doi.org/10.36713/epra32349",
+      "title": "INSTITUTIONAL ARCHITECTURE AND ECONOMIC EFFICIENCY OF NON-PERFORMING LOAN RECOVERY MECHANISMS IN UZBEKISTAN’S COMMERCIAL BANKING SECTOR",
+      "url": "https://doi.org/10.36713/epra32349",
+      "topics": [
+        "Banking stability, regulation, efficiency",
+        "Banking Sector Performance and Management",
+        "finance, banking, and market dynamics"
+      ],
+      "score": 95.0,
+      "discovery": {},
+      "claim_ids": [
+        "P01-C01",
+        "P01-C02"
+      ]
+    },
+    {
+      "paper_ref": "P02",
+      "paper_id": "repec:RePEc:boe:boeewp:024001",
+      "title": "We just ran thousands of local projections: here is what we learned about monetary policy",
+      "url": "https://ideas.repec.org/p/boe/boeewp/024001.html",
+      "topics": [],
+      "score": 95.0,
+      "discovery": {
+        "provider": "IDEAS/RePEc",
+        "series_url": "https://ideas.repec.org/s/boe/boeewp.html",
+        "free_download": true,
+        "date_precision": "day"
+      },
+      "claim_ids": [
+        "P02-C01",
+        "P02-C02"
+      ]
+    },
+    {
+      "paper_ref": "P03",
+      "paper_id": "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3315~dc55853ebf.en.pdf",
+      "title": "When the unthinkable happens : perceptions of monetary policy in tail events",
+      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3315~dc55853ebf.en.pdf",
+      "topics": [],
+      "score": 90.0,
+      "discovery": {},
+      "claim_ids": [
+        "P03-C01",
+        "P03-C02"
+      ]
+    },
+    {
+      "paper_ref": "P04",
+      "paper_id": "https://doi.org/10.47772/ijriss.2026.101100511",
+      "title": "Central Bank Credibility and Inflation Expectations in West Africa: A Case Study of the Central Bank of Nigeria",
+      "url": "https://doi.org/10.47772/ijriss.2026.101100511",
+      "topics": [
+        "Monetary Policy and Economic Impact",
+        "Economic theories and models",
+        "Market Dynamics and Volatility"
+      ],
+      "score": 90.0,
+      "discovery": {},
+      "claim_ids": [
+        "P04-C01",
+        "P04-C02"
+      ]
+    },
+    {
+      "paper_ref": "P05",
+      "paper_id": "https://doi.org/10.37284/eajbe.9.4.6529",
+      "title": "Monetary Policy Transmission Channels in Rwanda: A Vector Autoregression (VAR)/Vector Error Correction Model (VECM) Analysis of Interest Rate, Credit, and Exchange Rate Effects",
+      "url": "https://doi.org/10.37284/eajbe.9.4.6529",
+      "topics": [
+        "Monetary Policy and Economic Impact",
+        "Market Dynamics and Volatility",
+        "Banking stability, regulation, efficiency"
+      ],
+      "score": 90.0,
+      "discovery": {},
+      "claim_ids": [
+        "P05-C01",
+        "P05-C02"
+      ]
+    },
+    {
+      "paper_ref": "P06",
+      "paper_id": "repec:RePEc:boe:boeewp:024004",
+      "title": "Global determinacy according to HANK",
+      "url": "https://ideas.repec.org/p/boe/boeewp/024004.html",
+      "topics": [],
+      "score": 90.0,
+      "discovery": {
+        "provider": "IDEAS/RePEc",
+        "series_url": "https://ideas.repec.org/s/boe/boeewp.html",
+        "free_download": true,
+        "date_precision": "day"
+      },
+      "claim_ids": [
+        "P06-C01",
+        "P06-C02"
+      ]
+    },
+    {
+      "paper_ref": "P07",
+      "paper_id": "2612.11165v1",
+      "title": "Ramsey Taxation and Public Debt in Continuous Time",
+      "url": "http://arxiv.org/abs/2612.11165v1",
+      "topics": [],
+      "score": 85.0,
+      "discovery": {},
+      "claim_ids": [
+        "P07-C01",
+        "P07-C02"
+      ]
+    },
+    {
+      "paper_ref": "P08",
+      "paper_id": "openalex:W7249033406",
+      "title": "Tax Multiplier and Aggregate Demand: Assessing the Effectiveness of Fiscal Policy in an Open Economy",
+      "url": "https://semantjournals.org/index.php/AJCM/article/view/4571",
+      "topics": [
+        "Fiscal Policy and Economic Growth",
+        "Economic and Fiscal Studies",
+        "Monetary Policy and Economic Impact"
+      ],
+      "score": 85.0,
+      "discovery": {},
+      "claim_ids": [
+        "P08-C01",
+        "P08-C02"
+      ]
+    },
+    {
+      "paper_ref": "P09",
+      "paper_id": "https://doi.org/10.36713/epra32348",
+      "title": "INTEGRATING MACHINE LEARNING EARLY WARNING SYSTEMS AND DIGITAL COLLECTION WORKFLOWS INTO NON-PERFORMING LOAN RECOVERY IN EMERGING MARKETS",
+      "url": "https://doi.org/10.36713/epra32348",
+      "topics": [
+        "Financial Distress and Bankruptcy Prediction",
+        "Banking Sector Performance and Management",
+        "Banking stability, regulation, efficiency"
+      ],
+      "score": 85.0,
+      "discovery": {},
+      "claim_ids": [
+        "P09-C01",
+        "P09-C02"
+      ]
+    },
+    {
+      "paper_ref": "P10",
+      "paper_id": "https://doi.org/10.5281/zenodo.24416814",
+      "title": "CREDIT RISK AND INTERNAL AUDIT IN REDUCING NONPERFORMING LOANS IN UZBEKISTAN",
+      "url": "https://doi.org/10.5281/zenodo.24416814",
+      "topics": [
+        "Banking stability, regulation, efficiency",
+        "Banking Sector Performance and Management",
+        "Credit Risk and Financial Regulations"
+      ],
+      "score": 85.0,
+      "discovery": {
+        "channel": "citation_expansion",
+        "relation": "related_to_seed",
+        "seed_paper_id": "https://doi.org/10.36713/epra32349",
+        "seed_title": "INSTITUTIONAL ARCHITECTURE AND ECONOMIC EFFICIENCY OF NON-PERFORMING LOAN RECOVERY MECHANISMS IN UZBEKISTAN’S COMMERCIAL BANKING SECTOR",
+        "seed_score": 95.0
+      },
+      "claim_ids": [
+        "P10-C01",
+        "P10-C02"
+      ]
+    },
+    {
+      "paper_ref": "P11",
+      "paper_id": "worldbank:40143409",
+      "title": "Cash Transfers in Developing Countries : Local Multipliers, Aggregate Effects, and External Adjustment",
+      "url": "https://documents.worldbank.org/curated/en/099100312072645942",
+      "topics": [],
+      "score": 80.0,
+      "discovery": {},
+      "claim_ids": [
+        "P11-C01",
+        "P11-C02"
+      ]
+    },
+    {
+      "paper_ref": "P12",
+      "paper_id": "openalex:W7249161717",
+      "title": "Indirect Taxes and Inflation: An Analysis of the Impact of Value Added Tax Rate Reductions on Prices in Uzbekistan",
+      "url": "https://semantjournals.org/index.php/AJCM/article/view/4574",
+      "topics": [
+        "Economic and Fiscal Studies",
+        "Monetary Policy and Economic Impact",
+        "Taxation and Compliance Studies"
+      ],
+      "score": 80.0,
+      "discovery": {},
+      "claim_ids": [
+        "P12-C01",
+        "P12-C02"
+      ]
+    },
+    {
+      "paper_ref": "P13",
+      "paper_id": "2612.18072v1",
+      "title": "FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma",
+      "url": "http://arxiv.org/abs/2612.18072v1",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Stock Market Forecasting Methods",
+        "Computational and Text Analysis Methods"
+      ],
+      "score": 80.0,
+      "discovery": {},
+      "claim_ids": [
+        "P13-C01",
+        "P13-C02"
+      ]
+    },
+    {
+      "paper_ref": "P14",
+      "paper_id": "https://doi.org/10.32782/bses.102-9",
+      "title": "КАНАЛИ ВПЛИВУ МОНЕТАРНОЇ ПОЛІТИКИ НА ЕКОНОМІЧНУ АКТИВНІСТЬ ТА ЗАЙНЯТІСТЬ НАСЕЛЕННЯ",
+      "url": "https://doi.org/10.32782/bses.102-9",
+      "topics": [
+        "Monetary Policy and Economic Impact",
+        "Unemployment and Economic Growth",
+        "Economic Theory and Policy"
+      ],
+      "score": 75.0,
+      "discovery": {},
+      "claim_ids": [
+        "P14-C01",
+        "P14-C02"
+      ]
+    },
+    {
+      "paper_ref": "P15",
+      "paper_id": "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3318~c6ea1cc5c9.en.pdf",
+      "title": "Financing gaps, investment, and monetary policy transmission: evidence from a new euro-area index",
+      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3318~c6ea1cc5c9.en.pdf",
+      "topics": [],
+      "score": 75.0,
+      "discovery": {},
+      "claim_ids": [
+        "P15-C01",
+        "P15-C02"
+      ]
+    },
+    {
+      "paper_ref": "P16",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm",
+      "title": "FEDS Paper: Is the Neutral Rate Recoverable from the Yield Curve?",
+      "url": "https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm",
+      "topics": [],
+      "score": 75.0,
+      "discovery": {},
+      "claim_ids": [
+        "P16-C01",
+        "P16-C02"
+      ]
+    },
+    {
+      "paper_ref": "P17",
+      "paper_id": "2612.13809v1",
+      "title": "Factor-Augmented Local Projections with External Instruments",
+      "url": "http://arxiv.org/abs/2612.13809v1",
+      "topics": [],
+      "score": 70.0,
+      "discovery": {},
+      "claim_ids": [
+        "P17-C01",
+        "P17-C02"
+      ]
+    },
+    {
+      "paper_ref": "P18",
+      "paper_id": "https://doi.org/10.5281/zenodo.25132912",
+      "title": "Above Measured Inflation, in Line with Perceived Inflation: Household and Business Inflation Expectations in Uzbekistan, 2018–2026",
+      "url": "https://doi.org/10.5281/zenodo.25132912",
+      "topics": [
+        "Monetary Policy and Economic Impact",
+        "Economic theories and models",
+        "Market Dynamics and Volatility"
+      ],
+      "score": 70.0,
+      "discovery": {},
+      "claim_ids": [
+        "P18-C01",
+        "P18-C02"
+      ]
+    },
+    {
+      "paper_ref": "P19",
+      "paper_id": "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3316~964dc1dc2a.en.pdf",
+      "title": "The ECB in national parliaments: mapping discourse and its drivers",
+      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3316~964dc1dc2a.en.pdf",
+      "topics": [],
+      "score": 65.0,
+      "discovery": {},
+      "claim_ids": [
+        "P19-C01",
+        "P19-C02"
+      ]
+    },
+    {
+      "paper_ref": "P20",
+      "paper_id": "https://doi.org/10.69517/jbhm.2026.02.01.0004",
+      "title": "FinTech and employee-perceived service delivery performance in private commercial banks of Bangladesh: An employee-level study",
+      "url": "https://doi.org/10.69517/jbhm.2026.02.01.0004",
+      "topics": [
+        "Technology Adoption and User Behaviour",
+        "Digital Transformation in Financial Services",
+        "Technostress in Professional Settings"
+      ],
+      "score": 65.0,
+      "discovery": {},
+      "claim_ids": [
+        "P20-C01",
+        "P20-C02"
+      ]
+    },
+    {
+      "paper_ref": "P21",
+      "paper_id": "https://doi.org/10.25105/ijsmebs.v11i2.27475",
+      "title": "THE INFLUENCE OF CORPORATE GOVERNANCE MECHANISM ON THE FINANCIAL PERFORMANCE AND SHAREHOLDERS’ RETURNS OF LISTED DEPOSIT MONEY BANKS IN NIGERIA",
+      "url": "https://e-journal.trisakti.ac.id/index.php/ijsmebs/article/view/27475",
+      "topics": [
+        "Gender Diversity and Inequality",
+        "Corporate Finance and Governance",
+        "Corporate Governance and Financial Management"
+      ],
+      "score": 65.0,
+      "discovery": {},
+      "claim_ids": [
+        "P21-C01",
+        "P21-C02"
+      ]
+    },
+    {
+      "paper_ref": "P22",
+      "paper_id": "repec:RePEc:boe:boeewp:024003",
+      "title": "Credit constraints on firms matter for the transmission of household credit shocks",
+      "url": "https://ideas.repec.org/p/boe/boeewp/024003.html",
+      "topics": [],
+      "score": 65.0,
+      "discovery": {
+        "provider": "IDEAS/RePEc",
+        "series_url": "https://ideas.repec.org/s/boe/boeewp.html",
+        "free_download": true,
+        "date_precision": "day"
+      },
+      "claim_ids": [
+        "P22-C01",
+        "P22-C02"
+      ]
+    },
+    {
+      "paper_ref": "P23",
+      "paper_id": "https://doi.org/10.5281/zenodo.25094270",
+      "title": "FINANCIAL LIQUIDITY SHOCKS AND STOCK PRICE VOLATILITY IN NIGERIA: IMPLICATIONS FOR NIGERIA'S ECONOMIC PERFORMANCE",
+      "url": "https://doi.org/10.5281/zenodo.25094270",
+      "topics": [
+        "Monetary Policy and Economic Impact",
+        "Market Dynamics and Volatility",
+        "Financial Risk and Volatility Modeling"
+      ],
+      "score": 65.0,
+      "discovery": {},
+      "claim_ids": [
+        "P23-C01",
+        "P23-C02"
+      ]
+    },
+    {
+      "paper_ref": "P24",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/ifdp/taxable-income-on-the-job-ladder-on-the-job-search-and-the-welfare-cost-of-labor-taxation.htm",
+      "title": "IFDP Paper: Taxable Income on the Job Ladder: On-the-Job Search and the Welfare Cost of Labor Taxation",
+      "url": "https://www.federalreserve.gov/econres/ifdp/taxable-income-on-the-job-ladder-on-the-job-search-and-the-welfare-cost-of-labor-taxation.htm",
+      "topics": [],
+      "score": 65.0,
+      "discovery": {},
+      "claim_ids": [
+        "P24-C01",
+        "P24-C02"
+      ]
+    },
+    {
+      "paper_ref": "P25",
+      "paper_id": "https://doi.org/10.69739/jebc.v3i2.2625",
+      "title": "Assessing the Effects of Reserve Ratio on the Decisions Made by Bank Customers in Zambia",
+      "url": "https://doi.org/10.69739/jebc.v3i2.2625",
+      "topics": [
+        "Banking stability, regulation, efficiency",
+        "Monetary Policy and Economic Impact",
+        "Banking Sector Performance and Management"
+      ],
+      "score": 60.0,
+      "discovery": {},
+      "claim_ids": [
+        "P25-C01",
+        "P25-C02"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "P01-C01",
+      "paper_id": "https://doi.org/10.36713/epra32349",
+      "paper_ref": "P01",
+      "kind": "paper_summary",
+      "text": "论文利用乌兹别克斯坦央行监管统计和IMF-World Bank FSAP 2025资料，评估2021-2026年商业银行不良贷款回收机制的制度设计与运行效率，发现信贷快速扩张下潜在损失上升且IFRS问题资产认定远高于审慎口径，并提出多层级回收架构。",
+      "location": "AI paper-level summary",
+      "source_url": "https://doi.org/10.36713/epra32349"
+    },
+    {
+      "claim_id": "P01-C02",
+      "paper_id": "https://doi.org/10.36713/epra32349",
+      "paper_ref": "P01",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://doi.org/10.36713/epra32349"
+    },
+    {
+      "claim_id": "P02-C01",
+      "paper_id": "repec:RePEc:boe:boeewp:024001",
+      "paper_ref": "P02",
+      "kind": "paper_summary",
+      "text": "论文用数千种控制集下的局部投影方法，基于多种美国货币政策冲击测度检验货币政策传导，发现紧缩冲击普遍压低产出和价格、通胀峰值约12个月而产出约16-18个月，但估计存在显著设定不确定性且路径冲击多产生扩张性反应。",
+      "location": "AI paper-level summary",
+      "source_url": "https://ideas.repec.org/p/boe/boeewp/024001.html"
+    },
+    {
+      "claim_id": "P02-C02",
+      "paper_id": "repec:RePEc:boe:boeewp:024001",
+      "paper_ref": "P02",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://ideas.repec.org/p/boe/boeewp/024001.html"
+    },
+    {
+      "claim_id": "P03-C01",
+      "paper_id": "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3315~dc55853ebf.en.pdf",
+      "paper_ref": "P03",
+      "kind": "paper_summary",
+      "text": "论文通过学习模型和美國数据研究公众对货币政策在罕见严重供给冲击下的感知偏差，发现这种偏差会内生导致通胀持续高于目标和产出暂时超调，并可能削弱央行稳定努力。",
+      "location": "AI paper-level summary",
+      "source_url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3315~dc55853ebf.en.pdf"
+    },
+    {
+      "claim_id": "P03-C02",
+      "paper_id": "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3315~dc55853ebf.en.pdf",
+      "paper_ref": "P03",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3315~dc55853ebf.en.pdf"
+    },
+    {
+      "claim_id": "P04-C01",
+      "paper_id": "https://doi.org/10.47772/ijriss.2026.101100511",
+      "paper_ref": "P04",
+      "kind": "paper_summary",
+      "text": "论文构建基于偏离度的央行可信度指数，利用ARDL和SVAR模型分析尼日利亚央行可信度对通胀预期的影响，发现预期高度后顾、可信度与预期通胀负相关，且汇率贬值和财政主导削弱可信度。",
+      "location": "AI paper-level summary",
+      "source_url": "https://doi.org/10.47772/ijriss.2026.101100511"
+    },
+    {
+      "claim_id": "P04-C02",
+      "paper_id": "https://doi.org/10.47772/ijriss.2026.101100511",
+      "paper_ref": "P04",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://doi.org/10.47772/ijriss.2026.101100511"
+    },
+    {
+      "claim_id": "P05-C01",
+      "paper_id": "https://doi.org/10.37284/eajbe.9.4.6529",
+      "paper_ref": "P05",
+      "kind": "paper_summary",
+      "text": "论文使用VAR/VECM模型分析卢旺达2006-2024年货币政策传导渠道，发现汇率渠道最强、利率渠道较弱、信贷渠道短期有效但长期不显著。",
+      "location": "AI paper-level summary",
+      "source_url": "https://doi.org/10.37284/eajbe.9.4.6529"
+    },
+    {
+      "claim_id": "P05-C02",
+      "paper_id": "https://doi.org/10.37284/eajbe.9.4.6529",
+      "paper_ref": "P05",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://doi.org/10.37284/eajbe.9.4.6529"
+    },
+    {
+      "claim_id": "P06-C01",
+      "paper_id": "repec:RePEc:boe:boeewp:024004",
+      "paper_ref": "P06",
+      "kind": "paper_summary",
+      "text": "论文在具有有效下限约束的HANK模型中研究局部与全局确定性，发现标准模型存在全局不确定性问题，并分析被动货币政策、有限资产市场参与及收益率曲线控制对恢复全局确定性的作用。",
+      "location": "AI paper-level summary",
+      "source_url": "https://ideas.repec.org/p/boe/boeewp/024004.html"
+    },
+    {
+      "claim_id": "P06-C02",
+      "paper_id": "repec:RePEc:boe:boeewp:024004",
+      "paper_ref": "P06",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://ideas.repec.org/p/boe/boeewp/024004.html"
+    },
+    {
+      "claim_id": "P07-C01",
+      "paper_id": "2612.11165v1",
+      "paper_ref": "P07",
+      "kind": "paper_summary",
+      "text": "论文在连续时间下研究具有马尔可夫政府支出、扭曲性劳动税和无风险债务的拉姆齐税收问题，证明最优政策存在性、正则性及债务边界行为，并推导出财政反馈规则和债务与赤字的平稳分布。",
+      "location": "AI paper-level summary",
+      "source_url": "http://arxiv.org/abs/2612.11165v1"
+    },
+    {
+      "claim_id": "P07-C02",
+      "paper_id": "2612.11165v1",
+      "paper_ref": "P07",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "http://arxiv.org/abs/2612.11165v1"
+    },
+    {
+      "claim_id": "P08-C01",
+      "paper_id": "openalex:W7249033406",
+      "paper_ref": "P08",
+      "kind": "paper_summary",
+      "text": "论文用凯恩斯税收乘数比较封闭与开放经济（含比例所得税和边际进口倾向）下的税收乘数，情景计算显示乘数从4.0降至约1.0-1.5，并结合乌兹别克斯坦的进口依赖、汇款、非观测经济和通胀预期讨论财政刺激有效性及税收工具选择。",
+      "location": "AI paper-level summary",
+      "source_url": "https://semantjournals.org/index.php/AJCM/article/view/4571"
+    },
+    {
+      "claim_id": "P08-C02",
+      "paper_id": "openalex:W7249033406",
+      "paper_ref": "P08",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://semantjournals.org/index.php/AJCM/article/view/4571"
+    },
+    {
+      "claim_id": "P09-C01",
+      "paper_id": "https://doi.org/10.36713/epra32348",
+      "paper_ref": "P09",
+      "kind": "paper_summary",
+      "text": "论文利用乌兹别克斯坦商业银行2024–2026年监管数据，设计融合行为交易数据、可解释AI违约评分与自动化多渠道催收的五阶段预测回收流程，发现大型稳健银行NPL率1.5%–3.8%而激进数字零售银行达9.0%–13.4%，并展示如何压缩30天逾期向90天NPL的滚动率。",
+      "location": "AI paper-level summary",
+      "source_url": "https://doi.org/10.36713/epra32348"
+    },
+    {
+      "claim_id": "P09-C02",
+      "paper_id": "https://doi.org/10.36713/epra32348",
+      "paper_ref": "P09",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://doi.org/10.36713/epra32348"
+    },
+    {
+      "claim_id": "P10-C01",
+      "paper_id": "https://doi.org/10.5281/zenodo.24416814",
+      "paper_ref": "P10",
+      "kind": "paper_summary",
+      "text": "论文利用乌兹别克斯坦央行和审计署2024-2026年数据，分析商业银行通过信用风险管理和内部审计降低不良贷款的机制，发现NPL比率先降后升且国有银行风险更高，并提出嵌入内部审计的七阶段信贷流程模型。",
+      "location": "AI paper-level summary",
+      "source_url": "https://doi.org/10.5281/zenodo.24416814"
+    },
+    {
+      "claim_id": "P10-C02",
+      "paper_id": "https://doi.org/10.5281/zenodo.24416814",
+      "paper_ref": "P10",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://doi.org/10.5281/zenodo.24416814"
+    },
+    {
+      "claim_id": "P11-C01",
+      "paper_id": "worldbank:40143409",
+      "paper_ref": "P11",
+      "kind": "paper_summary",
+      "text": "论文构建一个校准于马拉维现金转移实验微观数据的两区域新凯恩斯小型开放经济模型，研究临时现金转移的本地GDP乘数（约等于1）及总体乘数，发现受资本流动限制和并行汇率影响，溢出效应为负导致总体乘数小于本地乘数，且项目规模扩大后本地乘数趋近总体乘数。",
+      "location": "AI paper-level summary",
+      "source_url": "https://documents.worldbank.org/curated/en/099100312072645942"
+    },
+    {
+      "claim_id": "P11-C02",
+      "paper_id": "worldbank:40143409",
+      "paper_ref": "P11",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://documents.worldbank.org/curated/en/099100312072645942"
+    },
+    {
+      "claim_id": "P12-C01",
+      "paper_id": "openalex:W7249161717",
+      "paper_ref": "P12",
+      "kind": "paper_summary",
+      "text": "论文以乌兹别克斯坦2019年和2023年两次增值税下调为案例，结合前后对比、最大价格效应测算和国际经验，发现增值税向价格传导不完全（2023年理论应降约2.6%但实际仅升0.3%），归因于竞争不足、有效税率偏低、通胀预期高和进口成本占比大，并提出税收与货币政策协调建议。",
+      "location": "AI paper-level summary",
+      "source_url": "https://semantjournals.org/index.php/AJCM/article/view/4574"
+    },
+    {
+      "claim_id": "P12-C02",
+      "paper_id": "openalex:W7249161717",
+      "paper_ref": "P12",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://semantjournals.org/index.php/AJCM/article/view/4574"
+    },
+    {
+      "claim_id": "P13-C01",
+      "paper_id": "2612.18072v1",
+      "paper_ref": "P13",
+      "kind": "paper_summary",
+      "text": "论文将FOMC会议纪要情感分析重构为面向增长、就业、通胀三个方面的条件分类任务，用FinBERT微调模型在10,500条标注句上训练，取得0.879准确率和0.798宏F1，并显示通胀方面指数比三种聚合情感模型更贴近通胀预期指标。",
+      "location": "AI paper-level summary",
+      "source_url": "http://arxiv.org/abs/2612.18072v1"
+    },
+    {
+      "claim_id": "P13-C02",
+      "paper_id": "2612.18072v1",
+      "paper_ref": "P13",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "http://arxiv.org/abs/2612.18072v1"
+    },
+    {
+      "claim_id": "P14-C01",
+      "paper_id": "https://doi.org/10.32782/bses.102-9",
+      "paper_ref": "P14",
+      "kind": "paper_summary",
+      "text": "该文为理论综述，系统梳理货币政策通过金融条件、消费投资与产出等中间环节间接影响就业的传导渠道，并讨论时滞、异质性效应及乌克兰战时特殊条件。",
+      "location": "AI paper-level summary",
+      "source_url": "https://doi.org/10.32782/bses.102-9"
+    },
+    {
+      "claim_id": "P14-C02",
+      "paper_id": "https://doi.org/10.32782/bses.102-9",
+      "paper_ref": "P14",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://doi.org/10.32782/bses.102-9"
+    },
+    {
+      "claim_id": "P15-C01",
+      "paper_id": "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3318~c6ea1cc5c9.en.pdf",
+      "paper_ref": "P15",
+      "kind": "paper_summary",
+      "text": "论文利用ECB企业融资调查与金融市场信息通过偏最小二乘法构建欧元区融资缺口指数，发现融资缺口越大未来投资越低，且融资缺口会放大紧缩性货币政策冲击对投资的抑制作用，尤其对融资缺口持续和财务状况较弱的企业更明显。",
+      "location": "AI paper-level summary",
+      "source_url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3318~c6ea1cc5c9.en.pdf"
+    },
+    {
+      "claim_id": "P15-C02",
+      "paper_id": "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3318~c6ea1cc5c9.en.pdf",
+      "paper_ref": "P15",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3318~c6ea1cc5c9.en.pdf"
+    },
+    {
+      "claim_id": "P16-C01",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm",
+      "paper_ref": "P16",
+      "kind": "paper_summary",
+      "text": "论文提出用带单位根因子的高斯仿射期限结构模型从国债收益率曲线中提取名义中性利率，发现变化可较精确推断但水平不确定性大，纳入调查利率预测可显著提高估计精度。",
+      "location": "AI paper-level summary",
+      "source_url": "https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm"
+    },
+    {
+      "claim_id": "P16-C02",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm",
+      "paper_ref": "P16",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm"
+    },
+    {
+      "claim_id": "P17-C01",
+      "paper_id": "2612.13809v1",
+      "paper_ref": "P17",
+      "kind": "paper_summary",
+      "text": "论文提出因子增强局部投影工具变量估计量（FA-LP-IV），在动态因子模型测量误差下具有一致性和渐近正态性，蒙特卡洛模拟显示其改进效率与推断，实证应用于货币政策冲击时使价格水平响应置信区间缩短21%-38%。",
+      "location": "AI paper-level summary",
+      "source_url": "http://arxiv.org/abs/2612.13809v1"
+    },
+    {
+      "claim_id": "P17-C02",
+      "paper_id": "2612.13809v1",
+      "paper_ref": "P17",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "http://arxiv.org/abs/2612.13809v1"
+    },
+    {
+      "claim_id": "P18-C01",
+      "paper_id": "https://doi.org/10.5281/zenodo.25132912",
+      "paper_ref": "P18",
+      "kind": "paper_summary",
+      "text": "利用乌兹别克斯坦央行2018-2026年调查数据，发现家庭和企业通胀预期比测度通胀高约4个百分点，差距源于感知通胀，且家庭预期在剔除该差距后优于无变化规则，为通胀目标制下的预期管理提供证据。",
+      "location": "AI paper-level summary",
+      "source_url": "https://doi.org/10.5281/zenodo.25132912"
+    },
+    {
+      "claim_id": "P18-C02",
+      "paper_id": "https://doi.org/10.5281/zenodo.25132912",
+      "paper_ref": "P18",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://doi.org/10.5281/zenodo.25132912"
+    },
+    {
+      "claim_id": "P19-C01",
+      "paper_id": "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3316~964dc1dc2a.en.pdf",
+      "paper_ref": "P19",
+      "kind": "paper_summary",
+      "text": "论文构建PLEN-ECB议会演讲数据集，用LLM标注主题并实证分析欧元区各国议会何时、如何及为何提及欧洲央行，发现话语受政治意识形态、危机事件与宏观经济金融状况驱动。",
+      "location": "AI paper-level summary",
+      "source_url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3316~964dc1dc2a.en.pdf"
+    },
+    {
+      "claim_id": "P19-C02",
+      "paper_id": "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3316~964dc1dc2a.en.pdf",
+      "paper_ref": "P19",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3316~964dc1dc2a.en.pdf"
+    },
+    {
+      "claim_id": "P20-C01",
+      "paper_id": "https://doi.org/10.69517/jbhm.2026.02.01.0004",
+      "paper_ref": "P20",
+      "kind": "paper_summary",
+      "text": "该研究基于孟加拉国297名私人商业银行员工的横截面调查，采用PLS-SEM检验FinTech采纳意愿、相对优势、员工便利性、技术支持、人力资源能力与 technostress 对员工感知服务交付绩效的影响，发现六条路径显著，模型解释36.2%的方差。",
+      "location": "AI paper-level summary",
+      "source_url": "https://doi.org/10.69517/jbhm.2026.02.01.0004"
+    },
+    {
+      "claim_id": "P20-C02",
+      "paper_id": "https://doi.org/10.69517/jbhm.2026.02.01.0004",
+      "paper_ref": "P20",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://doi.org/10.69517/jbhm.2026.02.01.0004"
+    },
+    {
+      "claim_id": "P21-C01",
+      "paper_id": "https://doi.org/10.25105/ijsmebs.v11i2.27475",
+      "paper_ref": "P21",
+      "kind": "paper_summary",
+      "text": "论文采用2019-2024年尼日利亚五家上市存款货币银行的平衡面板数据，运用池化OLS、固定效应与随机效应模型，发现董事会性别多样性对ROE有显著正向影响，而董事会规模影响不显著。",
+      "location": "AI paper-level summary",
+      "source_url": "https://e-journal.trisakti.ac.id/index.php/ijsmebs/article/view/27475"
+    },
+    {
+      "claim_id": "P21-C02",
+      "paper_id": "https://doi.org/10.25105/ijsmebs.v11i2.27475",
+      "paper_ref": "P21",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://e-journal.trisakti.ac.id/index.php/ijsmebs/article/view/27475"
+    },
+    {
+      "claim_id": "P22-C01",
+      "paper_id": "repec:RePEc:boe:boeewp:024003",
+      "paper_ref": "P22",
+      "kind": "paper_summary",
+      "text": "论文通过一般均衡模型研究企业抵押约束如何放大住房信贷冲击和货币政策冲击的效应，发现抵押效应强度取决于受约束主体、信贷集约边际和冲击来源。",
+      "location": "AI paper-level summary",
+      "source_url": "https://ideas.repec.org/p/boe/boeewp/024003.html"
+    },
+    {
+      "claim_id": "P22-C02",
+      "paper_id": "repec:RePEc:boe:boeewp:024003",
+      "paper_ref": "P22",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://ideas.repec.org/p/boe/boeewp/024003.html"
+    },
+    {
+      "claim_id": "P23-C01",
+      "paper_id": "https://doi.org/10.5281/zenodo.25094270",
+      "paper_ref": "P23",
+      "kind": "paper_summary",
+      "text": "论文使用EGARCH、VAR和SVAR模型分析1990-2023年尼日利亚金融流动性冲击对股市波动与经济增长的动态影响，发现股市波动与货币政策、货币供应、信贷、通胀和汇率相互关联并影响产出，建议改善货币政策传导与金融市场效率。",
+      "location": "AI paper-level summary",
+      "source_url": "https://doi.org/10.5281/zenodo.25094270"
+    },
+    {
+      "claim_id": "P23-C02",
+      "paper_id": "https://doi.org/10.5281/zenodo.25094270",
+      "paper_ref": "P23",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://doi.org/10.5281/zenodo.25094270"
+    },
+    {
+      "claim_id": "P24-C01",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/ifdp/taxable-income-on-the-job-ladder-on-the-job-search-and-the-welfare-cost-of-labor-taxation.htm",
+      "paper_ref": "P24",
+      "kind": "paper_summary",
+      "text": "论文在带在职搜寻的匹配模型中校准分析劳动所得税，发现沿工作阶梯的流动性使应税收入弹性对稳态边际无谓损失的修正提高19%至41%，而招聘市场复制与受控工资层级不改变该福利信息。",
+      "location": "AI paper-level summary",
+      "source_url": "https://www.federalreserve.gov/econres/ifdp/taxable-income-on-the-job-ladder-on-the-job-search-and-the-welfare-cost-of-labor-taxation.htm"
+    },
+    {
+      "claim_id": "P24-C02",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/ifdp/taxable-income-on-the-job-ladder-on-the-job-search-and-the-welfare-cost-of-labor-taxation.htm",
+      "paper_ref": "P24",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://www.federalreserve.gov/econres/ifdp/taxable-income-on-the-job-ladder-on-the-job-search-and-the-welfare-cost-of-labor-taxation.htm"
+    },
+    {
+      "claim_id": "P25-C01",
+      "paper_id": "https://doi.org/10.69739/jebc.v3i2.2625",
+      "paper_ref": "P25",
+      "kind": "paper_summary",
+      "text": "该研究以赞比亚卢萨卡50名商业银行客户问卷和10个访谈，描述性分析客户对法定存款准备金率的认知及其对存款和贷款需求的影响，发现认知度低且认知与感知的存款和贷款影响相关，但设计无法确立因果。",
+      "location": "AI paper-level summary",
+      "source_url": "https://doi.org/10.69739/jebc.v3i2.2625"
+    },
+    {
+      "claim_id": "P25-C02",
+      "paper_id": "https://doi.org/10.69739/jebc.v3i2.2625",
+      "paper_ref": "P25",
+      "kind": "metadata",
+      "text": "OpenAlex citation count: 0",
+      "location": "OpenAlex metadata",
+      "source_url": "https://doi.org/10.69739/jebc.v3i2.2625"
+    }
+  ]
+}

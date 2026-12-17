@@ -12551,6 +12551,122 @@
     "worldbank:40146156": {
       "title": "Priced at the Border : Quantifying EU CBAM Exposure, Costs, and Opportunities",
       "paper_id": "worldbank:40146156"
+    },
+    "2612.26923v1": {
+      "title": "Policy-Tree Descendant Algorithm for Solving Consumption-Saving Problems with a Safety Net",
+      "paper_id": "2612.26923v1"
+    },
+    "2612.26423v1": {
+      "title": "Hyperbolic-Type Transformations: Superpositions of Exponential Functions",
+      "paper_id": "2612.26423v1"
+    },
+    "2612.25877v1": {
+      "title": "Generalized Regression Discontinuity Extrapolation",
+      "paper_id": "2612.25877v1"
+    },
+    "2612.25815v1": {
+      "title": "Formalizing fundamentals of econometrics in Lean",
+      "paper_id": "2612.25815v1"
+    },
+    "2612.25730v1": {
+      "title": "Network Causal Trees with Augmented Inverse Probability Weighting under Interference across Clusters",
+      "paper_id": "2612.25730v1"
+    },
+    "2612.25527v1": {
+      "title": "Local Average Causal Effects with Continuous Treatment and Instrument",
+      "paper_id": "2612.25527v1"
+    },
+    "2612.25411v1": {
+      "title": "Treatment Effect Identification When the Transformation Is Unknown: Generalized Difference-in-Differences over the Box-Cox Family",
+      "paper_id": "2612.25411v1"
+    },
+    "2612.25389v1": {
+      "title": "Generalized Difference-in-Differences: Honest DiD on Two Axes, and Its Regularization Counterpart",
+      "paper_id": "2612.25389v1"
+    },
+    "2612.26926v1": {
+      "title": "Inverse Comparative Statics",
+      "paper_id": "2612.26926v1"
+    },
+    "2612.26767v1": {
+      "title": "When Should Unused Audit Capacity Expire? A Two-Period Inspection Game",
+      "paper_id": "2612.26767v1"
+    },
+    "2612.26748v1": {
+      "title": "Correlated Equilibrium: Anything Goes",
+      "paper_id": "2612.26748v1"
+    },
+    "2612.26585v1": {
+      "title": "Do cyclical majorities matter empirically beyond the question of whether a Condorcet winner exists?",
+      "paper_id": "2612.26585v1"
+    },
+    "2612.26473v1": {
+      "title": "Revealed Preference and Probabilistic Sophistication on General State Spaces: A Cumulative Dominance Approach",
+      "paper_id": "2612.26473v1"
+    },
+    "2612.26455v1": {
+      "title": "Efficiency and Fairness in Cost Sharing: Resolving Moulin's Conjectures",
+      "paper_id": "2612.26455v1"
+    },
+    "2612.25584v1": {
+      "title": "Digital Privacy",
+      "paper_id": "2612.25584v1"
+    },
+    "2612.25569v1": {
+      "title": "Consumer Profiling via Information Design",
+      "paper_id": "2612.25569v1"
+    },
+    "2612.25348v1": {
+      "title": "Who exits, who extracts, who gains: A distributional geometry for governing the commons",
+      "paper_id": "2612.25348v1"
+    },
+    "2612.25862v1": {
+      "title": "Ordinal and Cardinal Single Crossing: Monotone Choice, Screening, and Bayesian Games",
+      "paper_id": "2612.25862v1"
+    },
+    "2612.25863v1": {
+      "title": "The Limit Undersells",
+      "paper_id": "2612.25863v1"
+    },
+    "2612.26164v1": {
+      "title": "TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans",
+      "paper_id": "2612.26164v1"
+    },
+    "2612.25861v1": {
+      "title": "Autonomy Levels of AI in Business Operations",
+      "paper_id": "2612.25861v1"
+    },
+    "2612.25615v1": {
+      "title": "Flexible $L$-Estimation of the Enriched Truncated Exponentiated Generalized Family of Distributions",
+      "paper_id": "2612.25615v1"
+    },
+    "2612.26746v1": {
+      "title": "Mapping Europe's Defence Industrial Dependencies - What published research establishes about procurement, supply and industrial control",
+      "paper_id": "2612.26746v1"
+    },
+    "federal_reserve:https://www.federalreserve.gov/econres/feds/emergency-lending-and-moral-hazard.htm": {
+      "title": "FEDS Paper: Emergency Lending and Moral Hazard",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/feds/emergency-lending-and-moral-hazard.htm"
+    },
+    "repec:RePEc:ces:ceswps:_13234": {
+      "title": "Forecasting the Transition: Expectation Dynamics Under Climate Policy Instability",
+      "paper_id": "repec:RePEc:ces:ceswps:_13234"
+    },
+    "repec:RePEc:ces:ceswps:_13233": {
+      "title": "Light Pollution: Effects on Sleep, Work, and Mental Health",
+      "paper_id": "repec:RePEc:ces:ceswps:_13233"
+    },
+    "repec:RePEc:fip:fedfwp:104237": {
+      "title": "Heterogeneous Beliefs and Optimal Leverage Policy",
+      "paper_id": "repec:RePEc:fip:fedfwp:104237"
+    },
+    "repec:RePEc:fip:fedfwp:104240": {
+      "title": "The Shape of Beliefs: Forecast Skewness and Treasury Bonds",
+      "paper_id": "repec:RePEc:fip:fedfwp:104240"
+    },
+    "repec:RePEc:fip:fedpwp:104232": {
+      "title": "A Quantitative Model of Bank Merger Dynamics",
+      "paper_id": "repec:RePEc:fip:fedpwp:104232"
     }
   },
   "edges": [

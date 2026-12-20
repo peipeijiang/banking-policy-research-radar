@@ -12835,6 +12835,22 @@
     "repec:RePEc:fip:fedpwp:104256": {
       "title": "The Hidden Inflation in Homeowners Insurance",
       "paper_id": "repec:RePEc:fip:fedpwp:104256"
+    },
+    "W7252710506": {
+      "title": "Fuel Subsidy Reform and Inflation Expectations in Nigeria: Historical Evidence and Counterfactual Policy Simulations from Estimated Hybrid New Keynesian Phillips Curve, 2011Q1-2024Q4",
+      "paper_id": "https://doi.org/10.5281/zenodo.25322401"
+    },
+    "repec:RePEc:ces:ceswps:_13227": {
+      "title": "Gravity with Boolean Operators: The \"OR\" Is Just an Illusion",
+      "paper_id": "repec:RePEc:ces:ceswps:_13227"
+    },
+    "repec:RePEc:ces:ceswps:_13226": {
+      "title": "Revenue Effects of Tax Law Changes: Assessing Forecast Accuracy",
+      "paper_id": "repec:RePEc:ces:ceswps:_13226"
+    },
+    "repec:RePEc:bfr:banfra:1075": {
+      "title": "Revisiting the Contribution of Fire Sales to Financial Contagion",
+      "paper_id": "repec:RePEc:bfr:banfra:1075"
     }
   },
   "edges": [
@@ -58711,6 +58727,76 @@
     {
       "from": "W7252542055",
       "to": "W4211031312",
+      "type": "related"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W2122536487",
+      "type": "cites"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W2166854929",
+      "type": "cites"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W3123935426",
+      "type": "cites"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W4384103878",
+      "type": "cites"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W4390921200",
+      "type": "related"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W7160244997",
+      "type": "related"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W7127921572",
+      "type": "related"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W4409671666",
+      "type": "related"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W4399151027",
+      "type": "related"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W7166744251",
+      "type": "related"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W7079731000",
+      "type": "related"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W4410255519",
+      "type": "related"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W7134843356",
+      "type": "related"
+    },
+    {
+      "from": "W7252710506",
+      "to": "W7220579876",
       "type": "related"
     }
   ]

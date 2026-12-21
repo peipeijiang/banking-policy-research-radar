@@ -12688,10 +12688,6 @@
       "title": "The size of permutation-calibrated specification tests under heteroscedasticity, and a sign-flip remedy",
       "paper_id": "2612.29139v1"
     },
-    "2612.29377v1": {
-      "title": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model",
-      "paper_id": "2612.29377v1"
-    },
     "2612.28905v1": {
       "title": "Variance estimation with multi-way clustering and many regressors",
       "paper_id": "2612.28905v1"
@@ -12851,6 +12847,134 @@
     "repec:RePEc:bfr:banfra:1075": {
       "title": "Revisiting the Contribution of Fire Sales to Financial Contagion",
       "paper_id": "repec:RePEc:bfr:banfra:1075"
+    },
+    "2612.31123v1": {
+      "title": "A scalable architecture for learning economic world models",
+      "paper_id": "2612.31123v1"
+    },
+    "2612.31168v1": {
+      "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+      "paper_id": "2612.31168v1"
+    },
+    "2612.30838v1": {
+      "title": "How deadbands reprice imbalance prices in Nordic balancing markets",
+      "paper_id": "2612.30838v1"
+    },
+    "2612.30582v1": {
+      "title": "Persuading a Guilty Conscience: Expectation Steering in Information Design",
+      "paper_id": "2612.30582v1"
+    },
+    "2612.29879v1": {
+      "title": "Expanding public health insurance in childhood reduces epigenetic age acceleration",
+      "paper_id": "2612.29879v1"
+    },
+    "2612.30327v1": {
+      "title": "Market rules and new-battery prices decide the value of used electric vehicle batteries",
+      "paper_id": "2612.30327v1"
+    },
+    "2612.29709v1": {
+      "title": "Optimal subsidy schemes for renewable energy: Stackelberg mean-field game of timing with heterogeneous producers",
+      "paper_id": "2612.29709v1"
+    },
+    "2612.29680v1": {
+      "title": "Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery",
+      "paper_id": "2612.29680v1"
+    },
+    "2612.29597v1": {
+      "title": "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality",
+      "paper_id": "2612.29597v1"
+    },
+    "2612.30923v1": {
+      "title": "Auction Design for Mass Privatization: Pricing Firms and Allocating Ownership",
+      "paper_id": "2612.30923v1"
+    },
+    "2612.31006v1": {
+      "title": "When Should We Cluster Standard Errors in Repeated-Measures Survey Experiments? Finite-Population Inference and Moderator-Free Treatment-Effect Heterogeneity",
+      "paper_id": "2612.31006v1"
+    },
+    "2612.31299v1": {
+      "title": "Sensitivity Analysis for Treatment Effect Varieties with Application to Difference-in-Differences",
+      "paper_id": "2612.31299v1"
+    },
+    "2612.30555v1": {
+      "title": "Bias-Corrected Estimation and Inference in Dynamic Panel Threshold Models",
+      "paper_id": "2612.30555v1"
+    },
+    "2612.30728v1": {
+      "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+      "paper_id": "2612.30728v1"
+    },
+    "2612.30286v1": {
+      "title": "How Informative Are Distribution-Based Decentralization Metrics? Certificates under Capping and Attribution Uncertainty",
+      "paper_id": "2612.30286v1"
+    },
+    "2612.30007v1": {
+      "title": "Semiparametric Efficiency Bounds for Moment Restriction Models with Time Series Observations",
+      "paper_id": "2612.30007v1"
+    },
+    "2612.29377v2": {
+      "title": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model",
+      "paper_id": "2612.29377v2"
+    },
+    "2612.29981v1": {
+      "title": "Designing Experimental Selection Correction with Multiple Secondary Outcomes",
+      "paper_id": "2612.29981v1"
+    },
+    "2612.30975v1": {
+      "title": "Obviously Strategyproof Binary Allocation: the Power of Two Directions",
+      "paper_id": "2612.30975v1"
+    },
+    "2612.31339v1": {
+      "title": "Tariff Propagation and Strategic Trade Policy in Multimarket Networks",
+      "paper_id": "2612.31339v1"
+    },
+    "2612.30903v1": {
+      "title": "Computing Near-Optimal Auctions with Linear-Size Menus",
+      "paper_id": "2612.30903v1"
+    },
+    "2612.30863v1": {
+      "title": "Contingent Reasoning and the Design of Simple Auctions",
+      "paper_id": "2612.30863v1"
+    },
+    "2612.30801v1": {
+      "title": "Does Regret Matching Converge in Potential Games?",
+      "paper_id": "2612.30801v1"
+    },
+    "2612.30033v1": {
+      "title": "Justified Envy from Rejected Applicants in Teacher Assignment",
+      "paper_id": "2612.30033v1"
+    },
+    "2612.29695v1": {
+      "title": "When Does a Charge Move Cargo? A Control-Based Framework for Demurrage and Detention Above Compensatory Cost",
+      "paper_id": "2612.29695v1"
+    },
+    "2612.30956v1": {
+      "title": "Inference beyond Model Classes: Actuarial Workflows under the EU AI Act",
+      "paper_id": "2612.30956v1"
+    },
+    "2612.30892v1": {
+      "title": "Beyond regulatory VaR: The impact of internal ES on portfolio selection",
+      "paper_id": "2612.30892v1"
+    },
+    "2612.30542v1": {
+      "title": "FNUG: Factor-Neutral Update Gating for Anchored Option Hedging",
+      "paper_id": "2612.30542v1"
+    },
+    "2612.30107v1": {
+      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+      "paper_id": "2612.30107v1"
+    },
+    "W7252941515": {
+      "title": "INTEREST RATE SENSITIVITY OF SHARIAH-COMPLIANT AND CONVENTIONAL EQUITIES: A WAVELET ANALYSIS ACROSS INVESTMENT HORIZONS",
+      "paper_id": "https://doi.org/10.35631/aijbes.830022"
+    },
+    "W7253055463": {
+      "title": "The Reverse Credit Score (Reverse I-Score): A Behavioral SupTech Architecture for Institutional Transparency, Informed Market Choice, and Consumer Finance Resilience",
+      "paper_id": "https://doi.org/10.5281/zenodo.25404185"
+    },
+    "W7252971629": {
+      "title": "The Role of Monetary Policy in Ensuring Macroeconomic Stability in Uzbekistan: Evidence From the Transition to Inflation Targeting (2020–2025)",
+      "paper_id": "openalex:W7252971629"
     }
   },
   "edges": [
@@ -58797,6 +58921,391 @@
     {
       "from": "W7252710506",
       "to": "W7220579876",
+      "type": "related"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W1599341303",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W1966760175",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W1966772905",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W1976020937",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W1979777051",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W1985278115",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W1998606807",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2003317089",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2019231145",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2029056003",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2051330115",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2082330181",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2084050624",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2086789572",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2109901567",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2118775685",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2128853545",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2128911059",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2131055507",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2145947919",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2165714389",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2289104279",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2295221750",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2590851416",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2608018287",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2764672207",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2766992670",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2985701386",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W3047275862",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W3087901142",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W3122829783",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W3125190777",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W3125521572",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W3195027762",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W3212884957",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W4210414179",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W4239488419",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W4298352105",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W4307890916",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W4313655770",
+      "type": "cites"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2795917550",
+      "type": "related"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W1678154438",
+      "type": "related"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W7216490174",
+      "type": "related"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W7213247680",
+      "type": "related"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W3187949523",
+      "type": "related"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W4402785332",
+      "type": "related"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W3118896522",
+      "type": "related"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W7240546433",
+      "type": "related"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W7010409943",
+      "type": "related"
+    },
+    {
+      "from": "W7252941515",
+      "to": "W2295221750",
+      "type": "related"
+    },
+    {
+      "from": "W7253055463",
+      "to": "W2762908750",
+      "type": "related"
+    },
+    {
+      "from": "W7253055463",
+      "to": "W7215096842",
+      "type": "related"
+    },
+    {
+      "from": "W7253055463",
+      "to": "W7202152089",
+      "type": "related"
+    },
+    {
+      "from": "W7253055463",
+      "to": "W7154998082",
+      "type": "related"
+    },
+    {
+      "from": "W7253055463",
+      "to": "W2231869548",
+      "type": "related"
+    },
+    {
+      "from": "W7253055463",
+      "to": "W2787666643",
+      "type": "related"
+    },
+    {
+      "from": "W7253055463",
+      "to": "W7166980720",
+      "type": "related"
+    },
+    {
+      "from": "W7253055463",
+      "to": "W7154619611",
+      "type": "related"
+    },
+    {
+      "from": "W7253055463",
+      "to": "W7202184512",
+      "type": "related"
+    },
+    {
+      "from": "W7253055463",
+      "to": "W6986163344",
+      "type": "related"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W3188438939",
+      "type": "cites"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W4311360812",
+      "type": "cites"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W4381742708",
+      "type": "cites"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W4385879900",
+      "type": "cites"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W4389566734",
+      "type": "cites"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W4411544170",
+      "type": "cites"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W4411544171",
+      "type": "cites"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W7223404568",
+      "type": "related"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W7252467604",
+      "type": "related"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W4387313711",
+      "type": "related"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W7249006786",
+      "type": "related"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W7215594645",
+      "type": "related"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W7252473749",
+      "type": "related"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W7222068420",
+      "type": "related"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W7161519655",
+      "type": "related"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W7240941184",
+      "type": "related"
+    },
+    {
+      "from": "W7252971629",
+      "to": "W7242565943",
       "type": "related"
     }
   ]

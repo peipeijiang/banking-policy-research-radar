@@ -13211,6 +13211,122 @@
     "federal_reserve:https://www.federalreserve.gov/econres/ifdp/did-foreigners-pay-americas-tariffs-quantity-discounts-buyer-welfare-and-incomplete-pass-through.htm": {
       "title": "IFDP Paper: Did Foreigners Pay America's Tariffs? Quantity Discounts, Buyer Welfare, and Incomplete Pass-Through",
       "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/ifdp/did-foreigners-pay-americas-tariffs-quantity-discounts-buyer-welfare-and-incomplete-pass-through.htm"
+    },
+    "2612.37567v1": {
+      "title": "Measuring Disruptive Innovation with Semantic Links",
+      "paper_id": "2612.37567v1"
+    },
+    "2612.37550v1": {
+      "title": "Who Controls Global Production? Production and Ownership Networks in the Electronics Sector",
+      "paper_id": "2612.37550v1"
+    },
+    "2612.37441v1": {
+      "title": "Beyond the Price at the Pump: Energy News and Inflation Expectations",
+      "paper_id": "2612.37441v1"
+    },
+    "2612.37459v1": {
+      "title": "Forecasting Electricity Prices via a Smooth Transition Regression Model",
+      "paper_id": "2612.37459v1"
+    },
+    "2612.34878v1": {
+      "title": "Accounting for the cesarean section surge in Uruguay (2002-2024): decomposition evidence from a national birth registry",
+      "paper_id": "2612.34878v1"
+    },
+    "2612.34847v1": {
+      "title": "Estimating the Economic Complexity of Services through the Organization of Work",
+      "paper_id": "2612.34847v1"
+    },
+    "2612.37404v1": {
+      "title": "Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities",
+      "paper_id": "2612.37404v1"
+    },
+    "2612.35564v1": {
+      "title": "What Interdisciplinarity Scores Hide: Decomposing Rao-Stirling Diversity and Its Association with Citations",
+      "paper_id": "2612.35564v1"
+    },
+    "2612.37594v1": {
+      "title": "Nonparametric Test for the Equality of Conditional Distributions in Selection Models",
+      "paper_id": "2612.37594v1"
+    },
+    "2612.36073v1": {
+      "title": "Spectrally Residualized Shift-Share Instruments",
+      "paper_id": "2612.36073v1"
+    },
+    "2612.35935v1": {
+      "title": "Bootstrap inference for interactive fixed effects models under heteroskedasticity and serial dependence",
+      "paper_id": "2612.35935v1"
+    },
+    "2612.35819v1": {
+      "title": "Quantifying Identifying Power on a Common Domain",
+      "paper_id": "2612.35819v1"
+    },
+    "2612.35512v1": {
+      "title": "Quantile Mixture Models: Theory and Applications",
+      "paper_id": "2612.35512v1"
+    },
+    "2612.35511v1": {
+      "title": "Denoised IPW: Efficient Covariate Adjustment for Rank-Weighted Average Treatment Effects in Randomized Experiments",
+      "paper_id": "2612.35511v1"
+    },
+    "2612.35378v2": {
+      "title": "Bottom-Up Mixed-Frequency Data Sampling (BUMIDAS)",
+      "paper_id": "2612.35378v2"
+    },
+    "2612.35247v1": {
+      "title": "Gaussian Quasi-Maximum Likelihood When the Mean and the Autocovariances Share Parameters",
+      "paper_id": "2612.35247v1"
+    },
+    "2612.37700v1": {
+      "title": "Kidney Exchange with Outside Options",
+      "paper_id": "2612.37700v1"
+    },
+    "2612.37235v1": {
+      "title": "Stability in Matching with Negative Externalities via Leximin",
+      "paper_id": "2612.37235v1"
+    },
+    "2612.37137v1": {
+      "title": "Congestion Games with Resource-Dependent Weights and Weight-Scaled Payoff Functions",
+      "paper_id": "2612.37137v1"
+    },
+    "2612.36886v1": {
+      "title": "Mechanism design with a status quo game",
+      "paper_id": "2612.36886v1"
+    },
+    "2612.36011v1": {
+      "title": "Self-Financing Efficient Trade in Networks",
+      "paper_id": "2612.36011v1"
+    },
+    "2612.34781v1": {
+      "title": "The Optimality of the Straight-Jacket Auction",
+      "paper_id": "2612.34781v1"
+    },
+    "2612.34464v1": {
+      "title": "Optimal Dynamic Pricing under Price Bounds and Market Penetration Constraints: A Bass Diffusion Approach",
+      "paper_id": "2612.34464v1"
+    },
+    "2612.34306v1": {
+      "title": "When More Advice Is Worse",
+      "paper_id": "2612.34306v1"
+    },
+    "2612.37664v1": {
+      "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on $C_b$",
+      "paper_id": "2612.37664v1"
+    },
+    "W7253645663": {
+      "title": "Analisis Hubungan Kausalitas antara Jumlah Uang Beredar, BI Rate dan Inflasi di Indonesia",
+      "paper_id": "https://doi.org/10.35870/ljit.v5i1.10021"
+    },
+    "W7138925510": {
+      "title": "Investment under Joint Cost and Interest Rate Uncertainty: A Stochastic Control Approach",
+      "paper_id": "https://doi.org/10.9734/ajpas/2026/v28i121000"
+    },
+    "federal_reserve:https://www.federalreserve.gov/econres/ifdp/fiscal-inflation-in-a-currency-union.htm": {
+      "title": "IFDP Paper: Fiscal Inflation in a Currency Union",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/ifdp/fiscal-inflation-in-a-currency-union.htm"
+    },
+    "federal_reserve:https://www.federalreserve.gov/econres/ifdp/the-information-value-of-artificial-intelligence-evidence-from-firm-growth-and-labor-allocation.htm": {
+      "title": "IFDP Paper: The Information Value of Artificial Intelligence: Evidence from Firm Growth and Labor Allocation",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/ifdp/the-information-value-of-artificial-intelligence-evidence-from-firm-growth-and-labor-allocation.htm"
     }
   },
   "edges": [
@@ -59657,6 +59773,266 @@
     {
       "from": "W7253011382",
       "to": "W2245354703",
+      "type": "related"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W27299449",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W2579217080",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W3024150548",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W3091664987",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W3098349466",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W3159750827",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4283793388",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4309612196",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4311349498",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4313580955",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4320732917",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4399717936",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4401970536",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4410755198",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7215689081",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7217096400",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7218206494",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7218930733",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7220059452",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7220346202",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7221804880",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7225109977",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7237334552",
+      "type": "cites"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4413724566",
+      "type": "related"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7250583895",
+      "type": "related"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7215427533",
+      "type": "related"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W2901994705",
+      "type": "related"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4404622985",
+      "type": "related"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7161607805",
+      "type": "related"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7216968333",
+      "type": "related"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4403272346",
+      "type": "related"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W7204879294",
+      "type": "related"
+    },
+    {
+      "from": "W7253645663",
+      "to": "W4393165188",
+      "type": "related"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W1507126399",
+      "type": "cites"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W2033739349",
+      "type": "cites"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W2042775870",
+      "type": "cites"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W2161413792",
+      "type": "cites"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W2794841438",
+      "type": "cites"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W2999194924",
+      "type": "cites"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W3137837013",
+      "type": "cites"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W4365787967",
+      "type": "cites"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W4410897227",
+      "type": "cites"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W3121463250",
+      "type": "related"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W1518206442",
+      "type": "related"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W1592058094",
+      "type": "related"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W2999194924",
+      "type": "related"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W4247114723",
+      "type": "related"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W2137827141",
+      "type": "related"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W3137837013",
+      "type": "related"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W2612649241",
+      "type": "related"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W2121053404",
+      "type": "related"
+    },
+    {
+      "from": "W7138925510",
+      "to": "W4323855105",
       "type": "related"
     }
   ]

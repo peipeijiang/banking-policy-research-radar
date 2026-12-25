@@ -13467,6 +13467,130 @@
     "worldbank:40148923": {
       "title": "An Evaluation of Urban Targeting for Social Safety Nets : Innovations and Practice in Togo",
       "paper_id": "worldbank:40148923"
+    },
+    "2612.40729v1": {
+      "title": "Financing Social Value: Private, Philanthropic, and State Capital",
+      "paper_id": "2612.40729v1"
+    },
+    "2612.41197v1": {
+      "title": "Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts",
+      "paper_id": "2612.41197v1"
+    },
+    "2612.40709v1": {
+      "title": "Grant or Loan? Allocating Impact Capital under Scarcity",
+      "paper_id": "2612.40709v1"
+    },
+    "2612.40417v1": {
+      "title": "Entering the Index: Do AI Benchmark Scores Respond to a Leading Leaderboard?",
+      "paper_id": "2612.40417v1"
+    },
+    "2612.40114v1": {
+      "title": "Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea",
+      "paper_id": "2612.40114v1"
+    },
+    "2612.39990v1": {
+      "title": "Kritik der Neuronalen Vernunft - Pathologies and Remedies in Deep Learning for Dynamic Economic Models",
+      "paper_id": "2612.39990v1"
+    },
+    "2612.39940v1": {
+      "title": "What Prevents Health Insurance Take-up? Quantifying Frictions and Policy Responses",
+      "paper_id": "2612.39940v1"
+    },
+    "2612.31168v2": {
+      "title": "General Intelligence versus Market Data in Agentic Commerce: Evidence from Bargaining on eBay",
+      "paper_id": "2612.31168v2"
+    },
+    "2612.41248v1": {
+      "title": "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch",
+      "paper_id": "2612.41248v1"
+    },
+    "2612.41048v1": {
+      "title": "Comparing effects in additive models with applications to electricity prices",
+      "paper_id": "2612.41048v1"
+    },
+    "2612.40644v1": {
+      "title": "Sequential ABCs to Estimate Nonlinear DSGEs",
+      "paper_id": "2612.40644v1"
+    },
+    "2612.40219v1": {
+      "title": "Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices",
+      "paper_id": "2612.40219v1"
+    },
+    "2612.40205v1": {
+      "title": "On Nonlinear Eigenvalue Methods for Estimation and Identification-Robust Inference in Moment Restriction Models",
+      "paper_id": "2612.40205v1"
+    },
+    "2612.40192v1": {
+      "title": "Gradient descent updates for a projection-based test of regression specification",
+      "paper_id": "2612.40192v1"
+    },
+    "2612.39980v1": {
+      "title": "AKM When Mobility May Be Endogenous",
+      "paper_id": "2612.39980v1"
+    },
+    "2612.41297v1": {
+      "title": "A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints",
+      "paper_id": "2612.41297v1"
+    },
+    "2612.41189v1": {
+      "title": "Firm Entry, Timing, and Market Choice in Cournot and Stackelberg Duopoly",
+      "paper_id": "2612.41189v1"
+    },
+    "2612.40982v1": {
+      "title": "Hilbert Elasticity",
+      "paper_id": "2612.40982v1"
+    },
+    "2612.40977v1": {
+      "title": "A Unique Potential Maximizer Need Not Be Robust",
+      "paper_id": "2612.40977v1"
+    },
+    "2612.40161v1": {
+      "title": "Approximate Equilibria in Multiplayer Blackwell Games",
+      "paper_id": "2612.40161v1"
+    },
+    "2612.40102v1": {
+      "title": "Smooth Ambiguity, Probabilistic Sophistication, and the Bootstrap",
+      "paper_id": "2612.40102v1"
+    },
+    "2612.37812v1": {
+      "title": "Consistent and Proportional Approval-Based Multiwinner Rules",
+      "paper_id": "2612.37812v1"
+    },
+    "2612.41262v1": {
+      "title": "Thermodynamics of Asset Allocation",
+      "paper_id": "2612.41262v1"
+    },
+    "2612.40368v1": {
+      "title": "Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction",
+      "paper_id": "2612.40368v1"
+    },
+    "2612.39882v1": {
+      "title": "Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets",
+      "paper_id": "2612.39882v1"
+    },
+    "W7254239501": {
+      "title": "Improving Corporate Governance Based on International Standards to Enhance Loan Portfolio Quality in Commercial Banks",
+      "paper_id": "openalex:W7254239501"
+    },
+    "W7254193195": {
+      "title": "ECONOMETRIC MODELING OF ECONOMIC POLICY: ADVANCED TIME-SERIES AND PANEL-DATA ANALYSIS OF FISCAL POLICY, MONETARY POLICY, INFLATION, UNEMPLOYMENT, INVESTMENT, AND ECONOMIC GROWTH",
+      "paper_id": "https://doi.org/10.5281/zenodo.25550772"
+    },
+    "repec:RePEc:ces:ceswps:_13275": {
+      "title": "High School Majors and Cognitive Skill Development",
+      "paper_id": "repec:RePEc:ces:ceswps:_13275"
+    },
+    "repec:RePEc:ces:ceswps:_13276": {
+      "title": "Prompt-Based Search Markets",
+      "paper_id": "repec:RePEc:ces:ceswps:_13276"
+    },
+    "repec:RePEc:fip:fedpwp:104279": {
+      "title": "The Labor Market Consequences of an Increased Default Penalty",
+      "paper_id": "repec:RePEc:fip:fedpwp:104279"
+    },
+    "repec:RePEc:fip:fedpwp:104282": {
+      "title": "Investor Restrictions in Foreclosure Auctions",
+      "paper_id": "repec:RePEc:fip:fedpwp:104282"
     }
   },
   "edges": [
@@ -60588,6 +60712,126 @@
     {
       "from": "W7253970545",
       "to": "W3094417594",
+      "type": "related"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W2022787889",
+      "type": "cites"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W2339160413",
+      "type": "cites"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W4225355822",
+      "type": "cites"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W4386544583",
+      "type": "cites"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W7160709001",
+      "type": "related"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W7238559880",
+      "type": "related"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W7161669617",
+      "type": "related"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W7221507163",
+      "type": "related"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W7241992999",
+      "type": "related"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W7215154002",
+      "type": "related"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W3206365515",
+      "type": "related"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W7247472789",
+      "type": "related"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W7252391360",
+      "type": "related"
+    },
+    {
+      "from": "W7254239501",
+      "to": "W7219120612",
+      "type": "related"
+    },
+    {
+      "from": "W7254193195",
+      "to": "W2765686824",
+      "type": "related"
+    },
+    {
+      "from": "W7254193195",
+      "to": "W2939514556",
+      "type": "related"
+    },
+    {
+      "from": "W7254193195",
+      "to": "W2103045310",
+      "type": "related"
+    },
+    {
+      "from": "W7254193195",
+      "to": "W174911225",
+      "type": "related"
+    },
+    {
+      "from": "W7254193195",
+      "to": "W2737191815",
+      "type": "related"
+    },
+    {
+      "from": "W7254193195",
+      "to": "W203560379",
+      "type": "related"
+    },
+    {
+      "from": "W7254193195",
+      "to": "W7137120516",
+      "type": "related"
+    },
+    {
+      "from": "W7254193195",
+      "to": "W612724406",
+      "type": "related"
+    },
+    {
+      "from": "W7254193195",
+      "to": "W1196463951",
+      "type": "related"
+    },
+    {
+      "from": "W7254193195",
+      "to": "W4313325354",
       "type": "related"
     }
   ]

@@ -13667,6 +13667,190 @@
     "repec:RePEc:ces:ceswps:_13269": {
       "title": "Who Gains, Who Loses? The Morality of Shareholder Value",
       "paper_id": "repec:RePEc:ces:ceswps:_13269"
+    },
+    "2612.44627v1": {
+      "title": "Inference limits tacit collusion among language-model sellers in a uniform-price auction",
+      "paper_id": "2612.44627v1"
+    },
+    "2612.44049v1": {
+      "title": "Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation",
+      "paper_id": "2612.44049v1"
+    },
+    "2612.42986v1": {
+      "title": "The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews",
+      "paper_id": "2612.42986v1"
+    },
+    "2612.42985v1": {
+      "title": "Detecting strategic bidding and market manipulation in electricity markets: An ARMAX-GARCH anomaly-detection framework with evidence from Turkiye",
+      "paper_id": "2612.42985v1"
+    },
+    "2612.42857v1": {
+      "title": "Outsourcing Education: Experimental Evidence from Liberia",
+      "paper_id": "2612.42857v1"
+    },
+    "2612.42979v1": {
+      "title": "Restoring price signals in electricity markets: A rule-based alternative to cost-plus regulation",
+      "paper_id": "2612.42979v1"
+    },
+    "2612.42747v1": {
+      "title": "Direct vs indirect management training: Experimental evidence from schools in Mexico",
+      "paper_id": "2612.42747v1"
+    },
+    "2612.42658v1": {
+      "title": "Welfare Analysis in Non-Quasi-Linear Discrete Choice Models and Quasi-Linear Approximation",
+      "paper_id": "2612.42658v1"
+    },
+    "2612.42219v1": {
+      "title": "From Black Box to Glass Box: Explaining and Verifying Policy Effects in a Computable General Equilibrium Model of Korea",
+      "paper_id": "2612.42219v1"
+    },
+    "2612.44373v1": {
+      "title": "Moment Characterizations and Nonparametric Testing for Stochastic Orders",
+      "paper_id": "2612.44373v1"
+    },
+    "2612.43999v1": {
+      "title": "Can location data explain logistics clusters? Spatial feedback, correlated shocks and graph neural networks",
+      "paper_id": "2612.43999v1"
+    },
+    "2612.43979v1": {
+      "title": "Identification Contacts: Inference on Policy Effects with Discrete Outcomes",
+      "paper_id": "2612.43979v1"
+    },
+    "2612.43978v1": {
+      "title": "Testing the Judge Leniency Design: When Judges Are Hard to Rank",
+      "paper_id": "2612.43978v1"
+    },
+    "2612.43723v1": {
+      "title": "A Credible ATT for Staggered Difference-in-Differences",
+      "paper_id": "2612.43723v1"
+    },
+    "2612.42840v1": {
+      "title": "PolicyPFN, a Pretrained Transformer for Estimating Policy Effects from Panel Data",
+      "paper_id": "2612.42840v1"
+    },
+    "2612.42648v1": {
+      "title": "LASSO for Predictive Regression: Evidence from the Chinese Stock Market",
+      "paper_id": "2612.42648v1"
+    },
+    "2612.42488v1": {
+      "title": "IV Inference Robust to Weak Identification and Treatment Effect Heterogeneity",
+      "paper_id": "2612.42488v1"
+    },
+    "2612.42420v1": {
+      "title": "Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles",
+      "paper_id": "2612.42420v1"
+    },
+    "2612.42106v1": {
+      "title": "Regression Discontinuity in Time",
+      "paper_id": "2612.42106v1"
+    },
+    "2612.44555v1": {
+      "title": "When Communication Design Substitutes for Information Design",
+      "paper_id": "2612.44555v1"
+    },
+    "2612.44022v1": {
+      "title": "The Moroccan Public Procurement Game II: Costs under Complete Information",
+      "paper_id": "2612.44022v1"
+    },
+    "2612.43874v1": {
+      "title": "Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing",
+      "paper_id": "2612.43874v1"
+    },
+    "2612.43850v1": {
+      "title": "Finite Demand Waves: Learning, Supply, Advertising and Preorders",
+      "paper_id": "2612.43850v1"
+    },
+    "2612.43572v1": {
+      "title": "When Do Open-Loop Nash Equilibria of Policy Games Exist? A Counting Identity",
+      "paper_id": "2612.43572v1"
+    },
+    "2612.43542v1": {
+      "title": "Public vs Private Communication in Bayesian Games",
+      "paper_id": "2612.43542v1"
+    },
+    "2612.43504v1": {
+      "title": "The Price of Last Place: How a Vote Against Can Reduce Polarization",
+      "paper_id": "2612.43504v1"
+    },
+    "2612.43099v1": {
+      "title": "Robust Multi-Unit Auctions",
+      "paper_id": "2612.43099v1"
+    },
+    "2612.42938v1": {
+      "title": "When Does More Capital Make an Insurer Less Safe?",
+      "paper_id": "2612.42938v1"
+    },
+    "2612.42911v1": {
+      "title": "Bilateral Trade with Costly Information Acquisition",
+      "paper_id": "2612.42911v1"
+    },
+    "2612.42771v1": {
+      "title": "Ranking Learning Biases under Sequential Sampling",
+      "paper_id": "2612.42771v1"
+    },
+    "2612.42640v1": {
+      "title": "Further Results on Inverse Stochastic Dominance and their Implications on Quantile-based Poverty Measures",
+      "paper_id": "2612.42640v1"
+    },
+    "2612.42417v1": {
+      "title": "Can extra cash cause more loans to default?",
+      "paper_id": "2612.42417v1"
+    },
+    "2612.42413v1": {
+      "title": "Representativeness and Belief Updating",
+      "paper_id": "2612.42413v1"
+    },
+    "2612.42012v1": {
+      "title": "Dialogues and Bets under Misalignment",
+      "paper_id": "2612.42012v1"
+    },
+    "2612.41995v1": {
+      "title": "Do small-coalition tests suffice in efficient assignment?",
+      "paper_id": "2612.41995v1"
+    },
+    "2612.41794v1": {
+      "title": "Buyer Agents against AI Pricing Monocultures: Prompt Optimization in Multi-Agent Markets",
+      "paper_id": "2612.41794v1"
+    },
+    "2612.41790v1": {
+      "title": "Wealth-Based Majority Rule and Modular Median Mechanisms",
+      "paper_id": "2612.41790v1"
+    },
+    "2612.41703v1": {
+      "title": "The Classification of Electoral College Flips and an Impossibility Theorem",
+      "paper_id": "2612.41703v1"
+    },
+    "2612.44187v1": {
+      "title": "Conditional mean risk sharing for independent risks with infinite mean",
+      "paper_id": "2612.44187v1"
+    },
+    "2612.43535v1": {
+      "title": "What Backtests Cannot See",
+      "paper_id": "2612.43535v1"
+    },
+    "2612.42836v1": {
+      "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
+      "paper_id": "2612.42836v1"
+    },
+    "2612.42477v1": {
+      "title": "Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation",
+      "paper_id": "2612.42477v1"
+    },
+    "2612.42129v1": {
+      "title": "Finite-time ruin asymptotics in mixed-Poisson risk models with Bayesian premium adjustment",
+      "paper_id": "2612.42129v1"
+    },
+    "2612.44333v1": {
+      "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+      "paper_id": "2612.44333v1"
+    },
+    "2612.42523v1": {
+      "title": "A Survey of AI Agents in Financial Fraud Detection",
+      "paper_id": "2612.42523v1"
+    },
+    "federal_reserve:https://www.federalreserve.gov/econres/feds/when-stimulus-shows-up-measurement-and-the-micro-macro-consumption-puzzle.htm": {
+      "title": "FEDS Paper: When Stimulus Shows Up: Measurement and the Micro-Macro Consumption Puzzle",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/feds/when-stimulus-shows-up-measurement-and-the-micro-macro-consumption-puzzle.htm"
     }
   },
   "edges": [

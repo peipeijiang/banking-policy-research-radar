@@ -13828,10 +13828,6 @@
       "title": "What Backtests Cannot See",
       "paper_id": "2612.43535v1"
     },
-    "2612.42836v1": {
-      "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
-      "paper_id": "2612.42836v1"
-    },
     "2612.42477v1": {
       "title": "Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation",
       "paper_id": "2612.42477v1"
@@ -13851,6 +13847,154 @@
     "federal_reserve:https://www.federalreserve.gov/econres/feds/when-stimulus-shows-up-measurement-and-the-micro-macro-consumption-puzzle.htm": {
       "title": "FEDS Paper: When Stimulus Shows Up: Measurement and the Micro-Macro Consumption Puzzle",
       "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/feds/when-stimulus-shows-up-measurement-and-the-micro-macro-consumption-puzzle.htm"
+    },
+    "2612.47146v1": {
+      "title": "Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing",
+      "paper_id": "2612.47146v1"
+    },
+    "2612.46833v1": {
+      "title": "Political Cycles in AI Safety Research",
+      "paper_id": "2612.46833v1"
+    },
+    "2612.46530v1": {
+      "title": "Endogenous Global Value Chain Reconfiguration: The Role of Trade Fragmentation",
+      "paper_id": "2612.46530v1"
+    },
+    "2612.45496v1": {
+      "title": "World Model Econometrics: With an Application to Yield Curve Pricing",
+      "paper_id": "2612.45496v1"
+    },
+    "2612.47131v1": {
+      "title": "Nonlinear and State-Dependent Impulse Responses in Structural VARs: A Neural Network Approach",
+      "paper_id": "2612.47131v1"
+    },
+    "2612.46447v1": {
+      "title": "Dynamic Spatial Panel Structural Equation Models: Estimation, Forecasting, and Shock Propagation",
+      "paper_id": "2612.46447v1"
+    },
+    "2612.46374v1": {
+      "title": "Complementarity in Program Take-Up: Marginal Treatment Effects in 2$\\times$2 Factorial Experiments with Noncompliance",
+      "paper_id": "2612.46374v1"
+    },
+    "2612.46357v1": {
+      "title": "End-cut Preference in Regression Trees and Change-Point Tests: Mechanism and Correction",
+      "paper_id": "2612.46357v1"
+    },
+    "2612.46281v1": {
+      "title": "Empirical Processes for Two-Way Clustered Panels with Serial Dependence: A Stochastic Dominance Application",
+      "paper_id": "2612.46281v1"
+    },
+    "2612.46276v1": {
+      "title": "Identification and Estimation of Endogenous Link Effects under Partition Design",
+      "paper_id": "2612.46276v1"
+    },
+    "2612.45694v1": {
+      "title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
+      "paper_id": "2612.45694v1"
+    },
+    "2612.45560v1": {
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "paper_id": "2612.45560v1"
+    },
+    "2612.45531v1": {
+      "title": "Matrix Mixed-Frequency Three-Pass Regression Filter: Estimation, Inference, and Nowcasting",
+      "paper_id": "2612.45531v1"
+    },
+    "2612.45254v1": {
+      "title": "Synthetic Counterfactual Networks",
+      "paper_id": "2612.45254v1"
+    },
+    "2612.45246v1": {
+      "title": "Minimax-Optimal Estimation and Debiased Inference for Sparse Neural Network Regression",
+      "paper_id": "2612.45246v1"
+    },
+    "2612.45041v2": {
+      "title": "A Utility-Grounded Language Model for Mode Choice Across Heterogeneous Travel Surveys",
+      "paper_id": "2612.45041v2"
+    },
+    "2612.44858v1": {
+      "title": "Inference for sparse autoregressive conditional duration models with possibly infinite mean",
+      "paper_id": "2612.44858v1"
+    },
+    "2612.46747v1": {
+      "title": "An Early Existence Proof in Consumer Theory: A Critical Reassessment of Luigi Amoroso (1928)",
+      "paper_id": "2612.46747v1"
+    },
+    "2612.46699v1": {
+      "title": "The Design of Experience and the Discovery of Preferences",
+      "paper_id": "2612.46699v1"
+    },
+    "2612.46619v1": {
+      "title": "Lagrange Multipliers Before the Maximum",
+      "paper_id": "2612.46619v1"
+    },
+    "2612.46013v1": {
+      "title": "Nice Bargaining Games",
+      "paper_id": "2612.46013v1"
+    },
+    "2612.45828v1": {
+      "title": "Ramsey Taxation and the Long-Run Distribution of Public Debt",
+      "paper_id": "2612.45828v1"
+    },
+    "2612.45489v1": {
+      "title": "Beyond Borda. Universal Fairness in Sequential Drafts",
+      "paper_id": "2612.45489v1"
+    },
+    "2612.45046v1": {
+      "title": "SoK: Economics for Decentralization",
+      "paper_id": "2612.45046v1"
+    },
+    "2612.45325v1": {
+      "title": "Safe to Adopt, Risky to Upgrade: Information and Alignment in Delegated Pricing",
+      "paper_id": "2612.45325v1"
+    },
+    "2612.44758v1": {
+      "title": "Transparency Through Rumor",
+      "paper_id": "2612.44758v1"
+    },
+    "2612.47039v1": {
+      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+      "paper_id": "2612.47039v1"
+    },
+    "2612.46405v1": {
+      "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
+      "paper_id": "2612.46405v1"
+    },
+    "2612.45625v1": {
+      "title": "Same Pairwise Distributions, Different Portfolio Tail Risk: Bounding Expected Shortfall and Valuing Complete Observations under Log-Concavity",
+      "paper_id": "2612.45625v1"
+    },
+    "2612.42836v2": {
+      "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
+      "paper_id": "2612.42836v2"
+    },
+    "2612.45624v1": {
+      "title": "The Value of One More Count in Portfolio Risk Assessment: Sharp Bounds on Expected Shortfall for Two Binary Risks and a Third Exposure with Finitely Many Outcomes",
+      "paper_id": "2612.45624v1"
+    },
+    "2612.46667v1": {
+      "title": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
+      "paper_id": "2612.46667v1"
+    },
+    "2612.45670v1": {
+      "title": "Provable Purchase: Verified Authorization and Evidence for Card Disputes",
+      "paper_id": "2612.45670v1"
+    },
+    "W7254856920": {
+      "title": "Monetary Policy Transmission and Socioeconomic Outcomes in Developing Economies: A Structural Equation Modeling Approach",
+      "paper_id": "https://doi.org/10.55463/issn.1674-2974.53.11.1"
+    },
+    "W7254859057": {
+      "title": "TEACHING MATHEMATICAL MODELLING OF INFLATION EXPECTATIONS USING ARTIFICIAL INTELLIGENCE",
+      "paper_id": "https://doi.org/10.5281/zenodo.25707500"
+    },
+    "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3322~af2cd4e6cc.en.pdf": {
+      "title": "Deposit stickiness and market power: evidence from the ECB tightening cycle",
+      "paper_id": "ecb:https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3322~af2cd4e6cc.en.pdf"
+    },
+    "federal_reserve:https://www.federalreserve.gov/econres/feds/entrepreneurial-risk-taking-young-firm-dynamics-and-aggregate-implications.htm": {
+      "title": "FEDS Paper: Entrepreneurial Risk-Taking, Young Firm Dynamics, and Aggregate Implications",
+      "paper_id": "federal_reserve:https://www.federalreserve.gov/econres/feds/entrepreneurial-risk-taking-young-firm-dynamics-and-aggregate-implications.htm"
     }
   },
   "edges": [
@@ -63647,6 +63791,261 @@
     {
       "from": "W7254782273",
       "to": "W6949177227",
+      "type": "related"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W1978282661",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2030630447",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2034882029",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2038702827",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2052237872",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2071666535",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2084821910",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2104610120",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2137873244",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2152839769",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2160403299",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2185580901",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2253894436",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2342264066",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2587898219",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2614629730",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2784428980",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2808322056",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2907145232",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2942884285",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W3117248626",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W3121935849",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W3123102696",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W3124391625",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W4205499691",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W4254546686",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W4293761855",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W4298091299",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W4319315198",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W4404919619",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W4409416289",
+      "type": "cites"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W3125922415",
+      "type": "related"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W7163741584",
+      "type": "related"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2792337673",
+      "type": "related"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W3083348292",
+      "type": "related"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2982478674",
+      "type": "related"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W2024049271",
+      "type": "related"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W7133285693",
+      "type": "related"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W1982242090",
+      "type": "related"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W1488115999",
+      "type": "related"
+    },
+    {
+      "from": "W7254856920",
+      "to": "W7096564252",
+      "type": "related"
+    },
+    {
+      "from": "W7254859057",
+      "to": "W7080494481",
+      "type": "related"
+    },
+    {
+      "from": "W7254859057",
+      "to": "W7219985457",
+      "type": "related"
+    },
+    {
+      "from": "W7254859057",
+      "to": "W7252698887",
+      "type": "related"
+    },
+    {
+      "from": "W7254859057",
+      "to": "W7251993494",
+      "type": "related"
+    },
+    {
+      "from": "W7254859057",
+      "to": "W7164338402",
+      "type": "related"
+    },
+    {
+      "from": "W7254859057",
+      "to": "W4416684659",
+      "type": "related"
+    },
+    {
+      "from": "W7254859057",
+      "to": "W7221542324",
+      "type": "related"
+    },
+    {
+      "from": "W7254859057",
+      "to": "W4417536584",
+      "type": "related"
+    },
+    {
+      "from": "W7254859057",
+      "to": "W7243264168",
+      "type": "related"
+    },
+    {
+      "from": "W7254859057",
+      "to": "W4367184594",
       "type": "related"
     }
   ]
